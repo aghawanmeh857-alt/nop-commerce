@@ -1,0 +1,4207 @@
+{
+  "Products": [
+    {
+      "SKU": "KH-CAS-001",
+      "Name": "TOMS Alpargata Classic Slip-On Shoes",
+      "ShortDescription": "Classic slip-on shoes for everyday wear.",
+      "FullDescription": "<p>The TOMS Alpargata Classic is an easy slip-on for casual outfits. Pair it with jeans or chinos for everyday outings.</p>",
+      "Price": 49.0,
+      "ShowOnHomepage": false,
+      "DisplayOrder": 0,
+      "Categories": [
+        {
+          "Name": "Casual Shoes"
+        }
+      ],
+      "Sizes": [
+        {
+          "Name": "EU 40"
+        },
+        {
+          "Name": "EU 41"
+        },
+        {
+          "Name": "EU 42"
+        },
+        {
+          "Name": "EU 43"
+        },
+        {
+          "Name": "EU 44"
+        },
+        {
+          "Name": "EU 45"
+        }
+      ],
+      "Gender": "Men",
+      "Translations": [
+        {
+          "Language": "ar",
+          "LocaleKey": "Name",
+          "LocaleValue": "حذاء تومز ألبارغاتا كلاسيك"
+        },
+        {
+          "Language": "ar",
+          "LocaleKey": "ShortDescription",
+          "LocaleValue": "حذاء يومي سهل الارتداء بتصميم كلاسيكي."
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "Name",
+          "LocaleValue": "TOMS Alpargata Classic Slip-On Shoes"
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "ShortDescription",
+          "LocaleValue": "Classic slip-on shoes for everyday wear."
+        },
+        {
+          "Language": "ar",
+          "LocaleKey": "FullDescription",
+          "LocaleValue": "<p>حذاء تومز ألبارغاتا كلاسيك بتصميم سهل الارتداء. نسّقه مع الجينز أو بنطال تشينو للإطلالات اليومية.</p>"
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "FullDescription",
+          "LocaleValue": "<p>The TOMS Alpargata Classic is an easy slip-on for casual outfits. Pair it with jeans or chinos for everyday outings.</p>"
+        }
+      ],
+      "Image": "images/0001074_toms-alpargata-classic-slip-on-shoes.webp"
+    },
+    {
+      "SKU": "KH-CAT-001",
+      "Name": "Ariat Buckeye Slip On Waterproof Shoe",
+      "ShortDescription": "Footwear for men, selected for everyday wear.",
+      "FullDescription": "Ariat Buckeye Slip On Waterproof Shoe from Ariat. Explore this model in the casual shoes collection.",
+      "Price": 49.0,
+      "ShowOnHomepage": true,
+      "DisplayOrder": 0,
+      "Categories": [
+        {
+          "Name": "Casual Shoes"
+        }
+      ],
+      "Sizes": [
+        {
+          "Name": "EU 39"
+        },
+        {
+          "Name": "EU 40"
+        },
+        {
+          "Name": "EU 41"
+        },
+        {
+          "Name": "EU 42"
+        },
+        {
+          "Name": "EU 43"
+        },
+        {
+          "Name": "EU 44"
+        }
+      ],
+      "Gender": "Men",
+      "Translations": [
+        {
+          "Language": "ar",
+          "LocaleKey": "Name",
+          "LocaleValue": "حذاء رجالي | Ariat Buckeye Slip On Waterproof Shoe"
+        },
+        {
+          "Language": "ar",
+          "LocaleKey": "ShortDescription",
+          "LocaleValue": "حذاء رجالي ضمن تشكيلة أحذية يومية، مناسب لـالاستخدام اليومي."
+        },
+        {
+          "Language": "ar",
+          "LocaleKey": "FullDescription",
+          "LocaleValue": "حذاء رجالي ضمن تشكيلة أحذية يومية، مناسب لـالاستخدام اليومي. من ماركة Ariat."
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "Name",
+          "LocaleValue": "Ariat Buckeye Slip On Waterproof Shoe"
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "ShortDescription",
+          "LocaleValue": "Footwear for men, selected for everyday wear."
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "FullDescription",
+          "LocaleValue": "Ariat Buckeye Slip On Waterproof Shoe from Ariat. Explore this model in the casual shoes collection."
+        }
+      ],
+      "Image": "images/0001075_ariat-buckeye-slip-on-waterproof-shoe.webp"
+    },
+    {
+      "SKU": "KH-CAT-002",
+      "Name": "Johnston & Murphy McGuffey Oxford Shoes",
+      "ShortDescription": "Footwear for men, selected for everyday wear.",
+      "FullDescription": "Johnston & Murphy McGuffey Oxford Shoes from Johnston & Murphy. Explore this model in the casual shoes collection.",
+      "Price": 54.0,
+      "ShowOnHomepage": false,
+      "DisplayOrder": 0,
+      "Categories": [
+        {
+          "Name": "Casual Shoes"
+        }
+      ],
+      "Sizes": [
+        {
+          "Name": "EU 40"
+        },
+        {
+          "Name": "EU 41"
+        },
+        {
+          "Name": "EU 42"
+        },
+        {
+          "Name": "EU 43"
+        },
+        {
+          "Name": "EU 44"
+        },
+        {
+          "Name": "EU 45"
+        }
+      ],
+      "Gender": "Men",
+      "Translations": [
+        {
+          "Language": "ar",
+          "LocaleKey": "Name",
+          "LocaleValue": "حذاء رجالي | Johnston & Murphy McGuffey Oxford Shoes"
+        },
+        {
+          "Language": "ar",
+          "LocaleKey": "ShortDescription",
+          "LocaleValue": "حذاء رجالي ضمن تشكيلة أحذية يومية، مناسب لـالاستخدام اليومي."
+        },
+        {
+          "Language": "ar",
+          "LocaleKey": "FullDescription",
+          "LocaleValue": "حذاء رجالي ضمن تشكيلة أحذية يومية، مناسب لـالاستخدام اليومي. من ماركة Johnston & Murphy."
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "Name",
+          "LocaleValue": "Johnston & Murphy McGuffey Oxford Shoes"
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "ShortDescription",
+          "LocaleValue": "Footwear for men, selected for everyday wear."
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "FullDescription",
+          "LocaleValue": "Johnston & Murphy McGuffey Oxford Shoes from Johnston & Murphy. Explore this model in the casual shoes collection."
+        }
+      ],
+      "Image": "images/0001076_johnston-murphy-mcguffey-oxford-shoes.webp"
+    },
+    {
+      "SKU": "KH-CAT-003",
+      "Name": "Propet Portland Lace Up Shoes",
+      "ShortDescription": "Footwear for men, selected for everyday wear.",
+      "FullDescription": "Propet Portland Lace Up Shoes from Propet. Explore this modelin the casual shoes collection.",
+      "Price": 59.0,
+      "ShowOnHomepage": false,
+      "DisplayOrder": 0,
+      "Categories": [
+        {
+          "Name": "Casual Shoes"
+        }
+      ],
+      "Sizes": [
+        {
+          "Name": "EU 41"
+        },
+        {
+          "Name": "EU 42"
+        },
+        {
+          "Name": "EU 43"
+        },
+        {
+          "Name": "EU 44"
+        },
+        {
+          "Name": "EU 45"
+        },
+        {
+          "Name": "EU 46"
+        }
+      ],
+      "Gender": "Men",
+      "Translations": [
+        {
+          "Language": "ar",
+          "LocaleKey": "Name",
+          "LocaleValue": "حذاء رجالي | Propet Portland Lace Up Shoes"
+        },
+        {
+          "Language": "ar",
+          "LocaleKey": "ShortDescription",
+          "LocaleValue": "حذاء رجالي ضمن تشكيلة أحذية يومية، مناسب لـالاستخدام اليومي."
+        },
+        {
+          "Language": "ar",
+          "LocaleKey": "FullDescription",
+          "LocaleValue": "حذاء رجالي ضمن تشكيلة أحذية يومية، مناسب لـالاستخدام اليومي. من ماركة Propet."
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "Name",
+          "LocaleValue": "Propet Portland Lace Up Shoes"
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "ShortDescription",
+          "LocaleValue": "Footwear for men, selected for everyday wear."
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "FullDescription",
+          "LocaleValue": "Propet Portland Lace Up Shoes from Propet. Explore this model in the casual shoes collection."
+        }
+      ],
+      "Image": "images/0001077_propet-portland-lace-up-shoes.webp"
+    },
+    {
+      "SKU": "KH-CAT-004",
+      "Name": "Roper Clearcut Low Vintage Shoe",
+      "ShortDescription": "Footwear for men, selected for everyday wear.",
+      "FullDescription": "Roper Clearcut Low Vintage Shoe from Roper. Explore this model in the casual shoes collection.",
+      "Price": 39.0,
+      "ShowOnHomepage": false,
+      "DisplayOrder": 0,
+      "Categories": [
+        {
+          "Name": "Casual Shoes"
+        }
+      ],
+      "Sizes": [
+        {
+          "Name": "EU 40"
+        },
+        {
+          "Name": "EU 41"
+        },
+        {
+          "Name": "EU 42"
+        },
+        {
+          "Name": "EU 43"
+        },
+        {
+          "Name": "EU 44"
+        }
+      ],
+      "Gender": "Men",
+      "Translations": [
+        {
+          "Language": "ar",
+          "LocaleKey": "Name",
+          "LocaleValue": "حذاء رجالي | Roper Clearcut Low Vintage Shoe"
+        },
+        {
+          "Language": "ar",
+          "LocaleKey": "ShortDescription",
+          "LocaleValue": "حذاء رجالي ضمن تشكيلة أحذية يومية، مناسب لـالاستخدام اليومي."
+        },
+        {
+          "Language": "ar",
+          "LocaleKey": "FullDescription",
+          "LocaleValue": "حذاء رجالي ضمن تشكيلة أحذية يومية، مناسب لـالاستخدام اليومي. من ماركة Roper."
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "Name",
+          "LocaleValue": "Roper Clearcut Low Vintage Shoe"
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "ShortDescription",
+          "LocaleValue": "Footwear for men, selected for everyday wear."
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "FullDescription",
+          "LocaleValue": "Roper Clearcut Low Vintage Shoe from Roper. Explore this model in the casual shoes collection."
+        }
+      ],
+      "Image": "images/0001078_roper-clearcut-low-vintage-shoe.webp"
+    },
+    {
+      "SKU": "KH-CAT-005",
+      "Name": "Timberland Redwood Falls Waterproof Oxford Shoes",
+      "ShortDescription": "Footwear for men, selected for everyday wear.",
+      "FullDescription": "Timberland Redwood Falls Waterproof Oxford Shoes from Timberland. Explore this model in the casual shoes collection.",
+      "Price": 44.0,
+      "ShowOnHomepage": false,
+      "DisplayOrder": 0,
+      "Categories": [
+        {
+          "Name": "Casual Shoes"
+        }
+      ],
+      "Sizes": [
+        {
+          "Name": "EU 39"
+        },
+        {
+          "Name": "EU 40"
+        },
+        {
+          "Name": "EU 41"
+        },
+        {
+          "Name": "EU 42"
+        },
+        {
+          "Name": "EU 43"
+        },
+        {
+          "Name": "EU 44"
+        }
+      ],
+      "Gender": "Men",
+      "Translations": [
+        {
+          "Language": "ar",
+          "LocaleKey": "Name",
+          "LocaleValue": "حذاء رجالي | Timberland Redwood Falls Waterproof Oxford Shoes"
+        },
+        {
+          "Language": "ar",
+          "LocaleKey": "ShortDescription",
+          "LocaleValue": "حذاء رجالي ضمن تشكيلة أحذية يومية، مناسب لـالاستخدام اليومي."
+        },
+        {
+          "Language": "ar",
+          "LocaleKey": "FullDescription",
+          "LocaleValue": "حذاء رجالي ضمن تشكيلة أحذية يومية، مناسب لـالاستخدام اليومي. من ماركة Timberland."
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "Name",
+          "LocaleValue": "Timberland Redwood Falls Waterproof Oxford Shoes"
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "ShortDescription",
+          "LocaleValue": "Footwear for men, selected for everyday wear."
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "FullDescription",
+          "LocaleValue": "Timberland Redwood Falls Waterproof Oxford Shoes from Timberland. Explore this model in the casual shoes collection."
+        }
+      ],
+      "Image": "images/0001079_timberland-redwood-falls-waterproof-oxford-shoes.webp"
+    },
+    {
+      "SKU": "KH-CAT-006",
+      "Name": "Merrell Jungle Moc Slip On Shoes",
+      "ShortDescription": "Footwear for men, selected for everyday wear.",
+      "FullDescription": "Merrell Jungle Moc Slip On Shoes from Merrell. Explore this model in the casual shoes collection.",
+      "Price": 49.0,
+      "ShowOnHomepage": false,
+      "DisplayOrder": 0,
+      "Categories": [
+        {
+          "Name": "Casual Shoes"
+        }
+      ],
+      "Sizes": [
+        {
+          "Name": "EU 40"
+        },
+        {
+          "Name": "EU 41"
+        },
+        {
+          "Name": "EU 42"
+        },
+        {
+          "Name": "EU 43"
+        },
+        {
+          "Name": "EU 44"
+        },
+        {
+          "Name": "EU 45"
+        }
+      ],
+      "Gender": "Men",
+      "Translations": [
+        {
+          "Language": "ar",
+          "LocaleKey": "Name",
+          "LocaleValue": "حذاء رجالي | Merrell Jungle Moc Slip On Shoes"
+        },
+        {
+          "Language": "ar",
+          "LocaleKey": "ShortDescription",
+          "LocaleValue": "حذاء رجالي ضمن تشكيلة أحذية يومية، مناسب لـالاستخدام اليومي."
+        },
+        {
+          "Language": "ar",
+          "LocaleKey": "FullDescription",
+          "LocaleValue": "حذاء رجالي ضمن تشكيلة أحذية يومية، مناسب لـالاستخدام اليومي. من ماركة Merrell."
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "Name",
+          "LocaleValue": "Merrell Jungle Moc Slip On Shoes"
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "ShortDescription",
+          "LocaleValue": "Footwear for men, selected for everyday wear."
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "FullDescription",
+          "LocaleValue": "Merrell Jungle Moc Slip On Shoes from Merrell. Explore this model in the casual shoes collection."
+        }
+      ],
+      "Image": "images/0001080_merrell-jungle-moc-slip-on-shoes.webp"
+    },
+    {
+      "SKU": "KH-CAT-007",
+      "Name": "Olukai Moloa Slip On Shoes",
+      "ShortDescription": "Footwear for men, selected for everyday wear.",
+      "FullDescription": "Olukai Moloa Slip On Shoes from Olukai. Explore this model in the casual shoes collection.",
+      "Price": 54.0,
+      "ShowOnHomepage": false,
+      "DisplayOrder": 0,
+      "Categories": [
+        {
+          "Name": "Casual Shoes"
+        }
+      ],
+      "Sizes": [
+        {
+          "Name": "EU 41"
+        },
+        {
+          "Name": "EU 42"
+        },
+        {
+          "Name": "EU 43"
+        },
+        {
+          "Name": "EU 44"
+        },
+        {
+          "Name": "EU 45"
+        },
+        {
+          "Name": "EU 46"
+        }
+      ],
+      "Gender": "Men",
+      "Translations": [
+        {
+          "Language": "ar",
+          "LocaleKey": "Name",
+          "LocaleValue": "حذاء رجالي | Olukai Moloa Slip On Shoes"
+        },
+        {
+          "Language": "ar",
+          "LocaleKey": "ShortDescription",
+          "LocaleValue": "حذاء رجالي ضمن تشكيلة أحذية يومية، مناسب لـالاستخدام اليومي."
+        },
+        {
+          "Language": "ar",
+          "LocaleKey": "FullDescription",
+          "LocaleValue": "حذاء رجالي ضمن تشكيلة أحذية يومية، مناسب لـالاستخدام اليومي. من ماركة Olukai."
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "Name",
+          "LocaleValue": "Olukai Moloa Slip On Shoes"
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "ShortDescription",
+          "LocaleValue": "Footwear for men, selected for everyday wear."
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "FullDescription",
+          "LocaleValue": "Olukai Moloa Slip On Shoes from Olukai. Explore this model in the casual shoes collection."
+        }
+      ],
+      "Image": "images/0001081_olukai-moloa-slip-on-shoes.webp"
+    },
+    {
+      "SKU": "KH-CAT-008",
+      "Name": "Sperry Moc-Sider Quilted Nylon Slip On Shoes",
+      "ShortDescription": "Footwear for women, selected for everyday wear.",
+      "FullDescription": "Sperry Moc-Sider Quilted Nylon Slip On Shoes from Sperry. Explore this model in the casual shoes collection.",
+      "Price": 59.0,
+      "ShowOnHomepage": false,
+      "DisplayOrder": 0,
+      "Categories": [
+        {
+          "Name": "Casual Shoes"
+        }
+      ],
+      "Sizes": [
+        {
+          "Name": "EU 36"
+        },
+        {
+          "Name": "EU 37"
+        },
+        {
+          "Name": "EU 38"
+        },
+        {
+          "Name": "EU 39"
+        }
+      ],
+      "Gender": "Women",
+      "Translations": [
+        {
+          "Language": "ar",
+          "LocaleKey": "Name",
+          "LocaleValue": "حذاء نسائي | Sperry Moc-Sider Quilted Nylon Slip On Shoes"
+        },
+        {
+          "Language": "ar",
+          "LocaleKey": "ShortDescription",
+          "LocaleValue": "حذاء نسائي ضمن تشكيلة أحذية يومية، مناسب لـالاستخدام اليومي."
+        },
+        {
+          "Language": "ar",
+          "LocaleKey": "FullDescription",
+          "LocaleValue": "حذاء نسائي ضمن تشكيلة أحذية يومية، مناسب لـالاستخدام اليومي. من ماركة Sperry."
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "Name",
+          "LocaleValue": "Sperry Moc-Sider Quilted Nylon Slip On Shoes"
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "ShortDescription",
+          "LocaleValue": "Footwear for women, selected for everyday wear."
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "FullDescription",
+          "LocaleValue": "Sperry Moc-Sider Quilted Nylon Slip On Shoes from Sperry. Explore this model in the casual shoes collection."
+        }
+      ],
+      "Image": "images/0001082_sperry-moc-sider-quilted-nylon-slip-on-shoes.webp"
+    },
+    {
+      "SKU": "KH-CAT-009",
+      "Name": "TOMS Alpargata Slip On Flats",
+      "ShortDescription": "Footwear for women, selected for everyday wear.",
+      "FullDescription": "TOMS Alpargata Slip On Flats from TOMS. Explore this model in the casual shoes collection.",
+      "Price": 39.0,
+      "ShowOnHomepage": false,
+      "DisplayOrder": 0,
+      "Categories": [
+        {
+          "Name": "Casual Shoes"
+        }
+      ],
+      "Sizes": [
+        {
+          "Name": "EU 35"
+        },
+        {
+          "Name": "EU 36"
+        },
+        {
+          "Name": "EU 37"
+        },
+        {
+          "Name": "EU 38"
+        },
+        {
+          "Name": "EU 39"
+        }
+      ],
+      "Gender": "Women",
+      "Translations": [
+        {
+          "Language": "ar",
+          "LocaleKey": "Name",
+          "LocaleValue": "حذاء نسائي | TOMS Alpargata Slip On Flats"
+        },
+        {
+          "Language": "ar",
+          "LocaleKey": "ShortDescription",
+          "LocaleValue": "حذاء نسائي ضمن تشكيلة أحذية يومية، مناسب لـالاستخدام اليومي."
+        },
+        {
+          "Language": "ar",
+          "LocaleKey": "FullDescription",
+          "LocaleValue": "حذاء نسائي ضمن تشكيلة أحذية يومية، مناسب لـالاستخدام اليومي. من ماركة TOMS."
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "Name",
+          "LocaleValue": "TOMS Alpargata Slip On Flats"
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "ShortDescription",
+          "LocaleValue": "Footwear for women, selected for everyday wear."
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "FullDescription",
+          "LocaleValue": "TOMS Alpargata Slip On Flats from TOMS. Explore this model in the casual shoes collection."
+        }
+      ],
+      "Image": "images/0001083_toms-alpargata-slip-on-flats.webp"
+    },
+    {
+      "SKU": "KH-CAT-010",
+      "Name": "VANELi Serene Quilted Slip On Ballet Flats",
+      "ShortDescription": "Footwear for women, selected for everyday wear.",
+      "FullDescription": "VANELi Serene Quilted Slip On Ballet Flats from VANELi. Explore this model in the casual shoes collection.",
+      "Price": 44.0,
+      "ShowOnHomepage": false,
+      "DisplayOrder": 0,
+      "Categories": [
+        {
+          "Name": "Casual Shoes"
+        }
+      ],
+      "Sizes": [
+        {
+          "Name": "EU 36"
+        },
+        {
+          "Name": "EU 37"
+        },
+        {
+          "Name": "EU 38"
+        },
+        {
+          "Name": "EU 39"
+        },
+        {
+          "Name": "EU 40"
+        }
+      ],
+      "Gender": "Women",
+      "Translations": [
+        {
+          "Language": "ar",
+          "LocaleKey": "Name",
+          "LocaleValue": "حذاء نسائي | VANELi Serene Quilted Slip On Ballet Flats"
+        },
+        {
+          "Language": "ar",
+          "LocaleKey": "ShortDescription",
+          "LocaleValue": "حذاء نسائي ضمن تشكيلة أحذية يومية، مناسب لـالاستخدام اليومي."
+        },
+        {
+          "Language": "ar",
+          "LocaleKey": "FullDescription",
+          "LocaleValue": "حذاء نسائي ضمن تشكيلة أحذية يومية، مناسب لـالاستخدام اليومي. من ماركة VANELi."
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "Name",
+          "LocaleValue": "VANELi Serene Quilted Slip On Ballet Flats"
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "ShortDescription",
+          "LocaleValue": "Footwear for women, selected for everyday wear."
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "FullDescription",
+          "LocaleValue": "VANELi Serene Quilted Slip On Ballet Flats from VANELi. Explore this model in the casual shoes collection."
+        }
+      ],
+      "Image": "images/0001084_vaneli-serene-quilted-slip-on-ballet-flats.webp"
+    },
+    {
+      "SKU": "KH-CAT-011",
+      "Name": "Propet TravelActiv Mary Jane Flats",
+      "ShortDescription": "Footwear for women, selected for everyday wear.",
+      "FullDescription": "Propet TravelActiv Mary Jane Flats from Propet. Explore this model in the casual shoes collection.",
+      "Price": 49.0,
+      "ShowOnHomepage": false,
+      "DisplayOrder": 0,
+      "Categories": [
+        {
+          "Name": "Casual Shoes"
+        }
+      ],
+      "Sizes": [
+        {
+          "Name": "EU 37"
+        },
+        {
+          "Name": "EU 38"
+        },
+        {
+          "Name": "EU 39"
+        },
+        {
+          "Name": "EU 40"
+        },
+        {
+          "Name": "EU 41"
+        }
+      ],
+      "Gender": "Women",
+      "Translations": [
+        {
+          "Language": "ar",
+          "LocaleKey": "Name",
+          "LocaleValue": "حذاء نسائي | Propet TravelActiv Mary Jane Flats"
+        },
+        {
+          "Language": "ar",
+          "LocaleKey": "ShortDescription",
+          "LocaleValue": "حذاء نسائي ضمن تشكيلة أحذية يومية، مناسب لـالاستخدام اليومي."
+        },
+        {
+          "Language": "ar",
+          "LocaleKey": "FullDescription",
+          "LocaleValue": "حذاء نسائي ضمن تشكيلة أحذية يومية، مناسب لـالاستخدام اليومي. من ماركة Propet."
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "Name",
+          "LocaleValue": "Propet TravelActiv Mary Jane Flats"
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "ShortDescription",
+          "LocaleValue": "Footwear for women, selected for everyday wear."
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "FullDescription",
+          "LocaleValue": "Propet TravelActiv Mary Jane Flats from Propet. Explore this model in the casual shoes collection."
+        }
+      ],
+      "Image": "images/0001085_propet-travelactiv-mary-jane-flats.webp"
+    },
+    {
+      "SKU": "KH-CAT-012",
+      "Name": "Cole Haan Stassi Chain Loafer",
+      "ShortDescription": "Footwear for women, selected for everyday wear.",
+      "FullDescription": "Cole Haan Stassi Chain Loafer from Cole Haan. Explore this model in the casual shoes collection.",
+      "Price": 54.0,
+      "ShowOnHomepage": false,
+      "DisplayOrder": 0,
+      "Categories": [
+        {
+          "Name": "Casual Shoes"
+        }
+      ],
+      "Sizes": [
+        {
+          "Name": "EU 36"
+        },
+        {
+          "Name": "EU 37"
+        },
+        {
+          "Name": "EU 38"
+        },
+        {
+          "Name": "EU 39"
+        }
+      ],
+      "Gender": "Women",
+      "Translations": [
+        {
+          "Language": "ar",
+          "LocaleKey": "Name",
+          "LocaleValue": "حذاء نسائي | Cole Haan Stassi Chain Loafer"
+        },
+        {
+          "Language": "ar",
+          "LocaleKey": "ShortDescription",
+          "LocaleValue": "حذاء نسائي ضمن تشكيلة أحذية يومية، مناسب لـالاستخدام اليومي."
+        },
+        {
+          "Language": "ar",
+          "LocaleKey": "FullDescription",
+          "LocaleValue": "حذاء نسائي ضمن تشكيلة أحذية يومية، مناسب لـالاستخدام اليومي. من ماركة Cole Haan."
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "Name",
+          "LocaleValue": "Cole Haan Stassi Chain Loafer"
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "ShortDescription",
+          "LocaleValue": "Footwear for women, selected for everyday wear."
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "FullDescription",
+          "LocaleValue": "Cole Haan Stassi Chain Loafer from Cole Haan. Explore this model in the casual shoes collection."
+        }
+      ],
+      "Image": "images/0001086_cole-haan-stassi-chain-loafer.webp"
+    },
+    {
+      "SKU": "KH-CAT-013",
+      "Name": "BIRKENSTOCK Buckley Suede Leather Clog",
+      "ShortDescription": "Footwear for women, selected for everyday wear.",
+      "FullDescription": "BIRKENSTOCK Buckley Suede Leather Clog from BIRKENSTOCK. Explore this model in the casual shoes collection.",
+      "Price": 59.0,
+      "ShowOnHomepage": false,
+      "DisplayOrder": 0,
+      "Categories": [
+        {
+          "Name": "Casual Shoes"
+        }
+      ],
+      "Sizes": [
+        {
+          "Name": "EU 35"
+        },
+        {
+          "Name": "EU 36"
+        },
+        {
+          "Name": "EU 37"
+        },
+        {
+          "Name": "EU 38"
+        },
+        {
+          "Name": "EU 39"
+        }
+      ],
+      "Gender": "Women",
+      "Translations": [
+        {
+          "Language": "ar",
+          "LocaleKey": "Name",
+          "LocaleValue": "حذاء نسائي | BIRKENSTOCK Buckley Suede Leather Clog"
+        },
+        {
+          "Language": "ar",
+          "LocaleKey": "ShortDescription",
+          "LocaleValue": "حذاء نسائي ضمن تشكيلة أحذية يومية، مناسب لـالاستخدام اليومي."
+        },
+        {
+          "Language": "ar",
+          "LocaleKey": "FullDescription",
+          "LocaleValue": "حذاء نسائي ضمن تشكيلة أحذية يومية، مناسب لـالاستخدام اليومي. من ماركة BIRKENSTOCK."
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "Name",
+          "LocaleValue": "BIRKENSTOCK Buckley Suede Leather Clog"
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "ShortDescription",
+          "LocaleValue": "Footwear for women, selected for everyday wear."
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "FullDescription",
+          "LocaleValue": "BIRKENSTOCK Buckley Suede Leather Clog from BIRKENSTOCK. Explore this model in the casual shoes collection."
+        }
+      ],
+      "Image": "images/0001087_birkenstock-buckley-suede-leather-clog.webp"
+    },
+    {
+      "SKU": "KH-CAT-014",
+      "Name": "Matisse Nova Metallic Ballet Mary Jane Flats",
+      "ShortDescription": "Footwear for women, selected for everyday wear.",
+      "FullDescription": "Matisse Nova Metallic Ballet Mary Jane Flats from Matisse. Explore this model in the casual shoes collection.",
+      "Price": 39.0,
+      "ShowOnHomepage": false,
+      "DisplayOrder": 0,
+      "Categories": [
+        {
+          "Name": "Casual Shoes"
+        }
+      ],
+      "Sizes": [
+        {
+          "Name": "EU 36"
+        },
+        {
+          "Name": "EU 37"
+        },
+        {
+          "Name": "EU 38"
+        },
+        {
+          "Name": "EU 39"
+        },
+        {
+          "Name": "EU 40"
+        }
+      ],
+      "Gender": "Women",
+      "Translations": [
+        {
+          "Language": "ar",
+          "LocaleKey": "Name",
+          "LocaleValue": "حذاء نسائي | Matisse Nova Metallic Ballet Mary Jane Flats"
+        },
+        {
+          "Language": "ar",
+          "LocaleKey": "ShortDescription",
+          "LocaleValue": "حذاء نسائي ضمن تشكيلة أحذية يومية، مناسب لـالاستخدام اليومي."
+        },
+        {
+          "Language": "ar",
+          "LocaleKey": "FullDescription",
+          "LocaleValue": "حذاء نسائي ضمن تشكيلة أحذية يومية، مناسب لـالاستخدام اليومي. من ماركة Matisse."
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "Name",
+          "LocaleValue": "Matisse Nova Metallic Ballet Mary Jane Flats"
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "ShortDescription",
+          "LocaleValue": "Footwear for women, selected for everyday wear."
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "FullDescription",
+          "LocaleValue": "Matisse Nova Metallic Ballet Mary Jane Flats from Matisse. Explore this model in the casual shoes collection."
+        }
+      ],
+      "Image": "images/0001088_matisse-nova-metallic-ballet-mary-jane-flats.webp"
+    },
+    {
+      "SKU": "KH-CAT-015",
+      "Name": "Stacy Adams Hartcliffe Plain Toe Oxford Dress Shoes",
+      "ShortDescription": "Footwear for men, selected for formal outfits and occasions.",
+      "FullDescription": "Stacy Adams Hartcliffe Plain Toe Oxford Dress Shoes from Stacy Adams. Explore this model in the formal shoes collection.",
+      "Price": 60.0,
+      "ShowOnHomepage": false,
+      "DisplayOrder": 0,
+      "Categories": [
+        {
+          "Name": "Formal Shoes"
+        }
+      ],
+      "Sizes": [
+        {
+          "Name": "EU 41"
+        },
+        {
+          "Name": "EU 42"
+        },
+        {
+          "Name": "EU 43"
+        },
+        {
+          "Name": "EU 44"
+        },
+        {
+          "Name": "EU 45"
+        },
+        {
+          "Name": "EU 46"
+        }
+      ],
+      "Gender": "Men",
+      "Translations": [
+        {
+          "Language": "ar",
+          "LocaleKey": "Name",
+          "LocaleValue": "حذاء رجالي | Stacy Adams Hartcliffe Plain Toe Oxford Dress Shoes"
+        },
+        {
+          "Language": "ar",
+          "LocaleKey": "ShortDescription",
+          "LocaleValue": "حذاء رجالي ضمن تشكيلة أحذية رسمية، مناسب لـالإطلالات الرسمية والمناسبات."
+        },
+        {
+          "Language": "ar",
+          "LocaleKey": "FullDescription",
+          "LocaleValue": "حذاء رجالي ضمن تشكيلة أحذية رسمية، مناسب لـالإطلالات الرسمية والمناسبات. من ماركة Stacy Adams."
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "Name",
+          "LocaleValue": "Stacy Adams Hartcliffe Plain Toe Oxford Dress Shoes"
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "ShortDescription",
+          "LocaleValue": "Footwear for men, selected for formal outfits and occasions."
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "FullDescription",
+          "LocaleValue": "Stacy Adams Hartcliffe Plain Toe Oxford Dress Shoes from Stacy Adams. Explore this model in the formal shoes collection."
+        }
+      ],
+      "Image": "images/0001089_stacy-adams-hartcliffe-plain-toe-oxford-dress-shoes.webp"
+    },
+    {
+      "SKU": "KH-CAT-016",
+      "Name": "Johnston & Murphy Brady Oxford Lace Up Plain Toe Dress Shoes",
+      "ShortDescription": "Footwear for men, selected for formal outfits and occasions.",
+      "FullDescription": "Johnston & Murphy Brady Oxford Lace Up Plain Toe Dress Shoes from Johnston & Murphy. Explore this model in the formal shoes collection.",
+      "Price": 65.0,
+      "ShowOnHomepage": false,
+      "DisplayOrder": 0,
+      "Categories": [
+        {
+          "Name": "Formal Shoes"
+        }
+      ],
+      "Sizes": [
+        {
+          "Name": "EU 40"
+        },
+        {
+          "Name": "EU 41"
+        },
+        {
+          "Name": "EU 42"
+        },
+        {
+          "Name": "EU 43"
+        },
+        {
+          "Name": "EU 44"
+        }
+      ],
+      "Gender": "Men",
+      "Translations": [
+        {
+          "Language": "ar",
+          "LocaleKey": "Name",
+          "LocaleValue": "حذاء رجالي | Johnston & Murphy Brady Oxford Lace Up Plain Toe Dress Shoes"
+        },
+        {
+          "Language": "ar",
+          "LocaleKey": "ShortDescription",
+          "LocaleValue": "حذاء رجالي ضمن تشكيلة أحذية رسمية، مناسب لـالإطلالات الرسمية والمناسبات."
+        },
+        {
+          "Language": "ar",
+          "LocaleKey": "FullDescription",
+          "LocaleValue": "حذاء رجالي ضمن تشكيلة أحذية رسمية، مناسب لـالإطلالات الرسمية والمناسبات. من ماركة Johnston & Murphy."
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "Name",
+          "LocaleValue": "Johnston & Murphy Brady Oxford Lace Up Plain Toe Dress Shoes"
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "ShortDescription",
+          "LocaleValue": "Footwear for men, selected for formal outfits and occasions."
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "FullDescription",
+          "LocaleValue": "Johnston & Murphy Brady Oxford Lace Up Plain Toe Dress Shoes from Johnston & Murphy. Explore this model in the formal shoes collection."
+        }
+      ],
+      "Image": "images/0001090_johnston-murphy-brady-oxford-lace-up-plain-toe-dress-shoes.webp"
+    },
+    {
+      "SKU": "KH-CAT-017",
+      "Name": "Propet Flynn Slip On Moc Toe Dress Shoes",
+      "ShortDescription": "Footwear for men, selected for formal outfits and occasions.",
+      "FullDescription": "Propet Flynn Slip On Moc Toe Dress Shoes from Propet. Explore this model in the formal shoes collection.",
+      "Price": 70.0,
+      "ShowOnHomepage": false,
+      "DisplayOrder": 0,
+      "Categories": [
+        {
+          "Name": "Formal Shoes"
+        }
+      ],
+      "Sizes": [
+        {
+          "Name": "EU 39"
+        },
+        {
+          "Name": "EU 40"
+        },
+        {
+          "Name": "EU 41"
+        },
+        {
+          "Name": "EU 42"
+        },
+        {
+          "Name": "EU 43"
+        },
+        {
+          "Name": "EU 44"
+        }
+      ],
+      "Gender": "Men",
+      "Translations": [
+        {
+          "Language": "ar",
+          "LocaleKey": "Name",
+          "LocaleValue": "حذاء رجالي | Propet Flynn Slip On Moc Toe Dress Shoes"
+        },
+        {
+          "Language": "ar",
+          "LocaleKey": "ShortDescription",
+          "LocaleValue": "حذاء رجالي ضمن تشكيلة أحذية رسمية، مناسب لـالإطلالات الرسمية والمناسبات."
+        },
+        {
+          "Language": "ar",
+          "LocaleKey": "FullDescription",
+          "LocaleValue": "حذاء رجالي ضمن تشكيلة أحذية رسمية، مناسب لـالإطلالات الرسمية والمناسبات. من ماركة Propet."
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "Name",
+          "LocaleValue": "Propet Flynn Slip On Moc Toe Dress Shoes"
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "ShortDescription",
+          "LocaleValue": "Footwear for men, selected for formal outfits and occasions."
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "FullDescription",
+          "LocaleValue": "Propet Flynn Slip On Moc Toe Dress Shoes from Propet. Explore this model in the formal shoes collection."
+        }
+      ],
+      "Image": "images/0001091_propet-flynn-slip-on-moc-toe-dress-shoes.webp"
+    },
+    {
+      "SKU": "KH-CAT-018",
+      "Name": "Rush by Gordon Rush Oxford II Plain Toe Dress Shoes",
+      "ShortDescription": "Footwear for men, selected for formal outfits and occasions.",
+      "FullDescription": "Rush by Gordon Rush Oxford II Plain Toe Dress Shoes from Rush by Gordon Rush. Explore this model in the formal shoes collection.",
+      "Price": 75.0,
+      "ShowOnHomepage": false,
+      "DisplayOrder": 0,
+      "Categories": [
+        {
+          "Name": "Formal Shoes"
+        }
+      ],
+      "Sizes": [
+        {
+          "Name": "EU 40"
+        },
+        {
+          "Name": "EU 41"
+        },
+        {
+          "Name": "EU 42"
+        },
+        {
+          "Name": "EU 43"
+        },
+        {
+          "Name": "EU 44"
+        },
+        {
+          "Name": "EU 45"
+        }
+      ],
+      "Gender": "Men",
+      "Translations": [
+        {
+          "Language": "ar",
+          "LocaleKey": "Name",
+          "LocaleValue": "حذاء رجالي | Rush by Gordon Rush Oxford II Plain Toe Dress Shoes"
+        },
+        {
+          "Language": "ar",
+          "LocaleKey": "ShortDescription",
+          "LocaleValue": "حذاء رجالي ضمن تشكيلة أحذية رسمية، مناسب لـالإطلالات الرسمية والمناسبات."
+        },
+        {
+          "Language": "ar",
+          "LocaleKey": "FullDescription",
+          "LocaleValue": "حذاء رجالي ضمن تشكيلة أحذية رسمية، مناسب لـالإطلالات الرسمية والمناسبات. من ماركة Rush by Gordon Rush."
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "Name",
+          "LocaleValue": "Rush by Gordon Rush Oxford II Plain Toe Dress Shoes"
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "ShortDescription",
+          "LocaleValue": "Footwear for men, selected for formal outfits and occasions."
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "FullDescription",
+          "LocaleValue": "Rush by Gordon Rush Oxford II Plain Toe Dress Shoes from Rush by Gordon Rush. Explore this model in the formal shoes collection."
+        }
+      ],
+      "Image": "images/0001092_rush-by-gordon-rush-oxford-ii-plain-toe-dress-shoes.webp"
+    },
+    {
+      "SKU": "KH-CAT-019",
+      "Name": "Frye Paul Bal Oxford Cap Toe Dress Shoe",
+      "ShortDescription": "Footwear for men, selected for formal outfits and occasions.",
+      "FullDescription": "Frye Paul Bal Oxford Cap Toe Dress Shoe from Frye. Explore this model in the formal shoes collection.",
+      "Price": 55.0,
+      "ShowOnHomepage": false,
+      "DisplayOrder": 0,
+      "Categories": [
+        {
+          "Name": "Formal Shoes"
+        }
+      ],
+      "Sizes": [
+        {
+          "Name": "EU 41"
+        },
+        {
+          "Name": "EU 42"
+        },
+        {
+          "Name": "EU 43"
+        },
+        {
+          "Name": "EU 44"
+        },
+        {
+          "Name": "EU 45"
+        },
+        {
+          "Name": "EU 46"
+        }
+      ],
+      "Gender": "Men",
+      "Translations": [
+        {
+          "Language": "ar",
+          "LocaleKey": "Name",
+          "LocaleValue": "حذاء رجالي | Frye Paul Bal Oxford Cap Toe Dress Shoe"
+        },
+        {
+          "Language": "ar",
+          "LocaleKey": "ShortDescription",
+          "LocaleValue": "حذاء رجالي ضمن تشكيلة أحذية رسمية، مناسب لـالإطلالات الرسمية والمناسبات."
+        },
+        {
+          "Language": "ar",
+          "LocaleKey": "FullDescription",
+          "LocaleValue": "حذاء رجالي ضمن تشكيلة أحذية رسمية، مناسب لـالإطلالات الرسمية والمناسبات. من ماركة Frye."
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "Name",
+          "LocaleValue": "Frye Paul Bal Oxford Cap Toe Dress Shoe"
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "ShortDescription",
+          "LocaleValue": "Footwear for men, selected for formal outfits and occasions."
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "FullDescription",
+          "LocaleValue": "Frye Paul Bal Oxford Cap Toe Dress Shoe from Frye. Explore this model in the formal shoes collection."
+        }
+      ],
+      "Image": "images/0001093_frye-paul-bal-oxford-cap-toe-dress-shoe.webp"
+    },
+    {
+      "SKU": "KH-CAT-020",
+      "Name": "Sperry Overlook Smoking Slip On Plain Toe Dress Shoes",
+      "ShortDescription": "Footwear for men, selected for formal outfits and occasions.",
+      "FullDescription": "Sperry Overlook Smoking Slip On Plain Toe Dress Shoes from Sperry. Explore this model in the formal shoes collection.",
+      "Price": 60.0,
+      "ShowOnHomepage": false,
+      "DisplayOrder": 0,
+      "Categories": [
+        {
+          "Name": "Formal Shoes"
+        }
+      ],
+      "Sizes": [
+        {
+          "Name": "EU 40"
+        },
+        {
+          "Name": "EU 41"
+        },
+        {
+          "Name": "EU 42"
+        },
+        {
+          "Name": "EU 43"
+        },
+        {
+          "Name": "EU 44"
+        }
+      ],
+      "Gender": "Men",
+      "Translations": [
+        {
+          "Language": "ar",
+          "LocaleKey": "Name",
+          "LocaleValue": "حذاء رجالي | Sperry Overlook Smoking Slip On Plain Toe Dress Shoes"
+        },
+        {
+          "Language": "ar",
+          "LocaleKey": "ShortDescription",
+          "LocaleValue": "حذاء رجالي ضمن تشكيلة أحذية رسمية، مناسب لـالإطلالات الرسمية والمناسبات."
+        },
+        {
+          "Language": "ar",
+          "LocaleKey": "FullDescription",
+          "LocaleValue": "حذاء رجالي ضمن تشكيلة أحذية رسمية، مناسب لـالإطلالات الرسمية والمناسبات. من ماركة Sperry."
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "Name",
+          "LocaleValue": "Sperry Overlook Smoking Slip On Plain Toe Dress Shoes"
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "ShortDescription",
+          "LocaleValue": "Footwear for men, selected for formal outfits and occasions."
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "FullDescription",
+          "LocaleValue": "Sperry Overlook Smoking Slip On Plain Toe Dress Shoes from Sperry. Explore this model in the formal shoes collection."
+        }
+      ],
+      "Image": "images/0001094_sperry-overlook-smoking-slip-on-plain-toe-dress-shoes.webp"
+    },
+    {
+      "SKU": "KH-CAT-021",
+      "Name": "Stacy Adams Kaylor Bit Loafer Moc Toe Dress Shoes",
+      "ShortDescription": "Footwear for men, selected for formal outfits and occasions.",
+      "FullDescription": "Stacy Adams Kaylor Bit Loafer Moc Toe Dress Shoes from Stacy Adams. Explore this model in the formal shoes collection.",
+      "Price": 65.0,
+      "ShowOnHomepage": false,
+      "DisplayOrder": 0,
+      "Categories": [
+        {
+          "Name": "Formal Shoes"
+        }
+      ],
+      "Sizes": [
+        {
+          "Name": "EU 39"
+        },
+        {
+          "Name": "EU 40"
+        },
+        {
+          "Name": "EU 41"
+        },
+        {
+          "Name": "EU 42"
+        },
+        {
+          "Name": "EU 43"
+        },
+        {
+          "Name": "EU 44"
+        }
+      ],
+      "Gender": "Men",
+      "Translations": [
+        {
+          "Language": "ar",
+          "LocaleKey": "Name",
+          "LocaleValue": "حذاء رجالي | Stacy Adams Kaylor Bit Loafer Moc Toe Dress Shoes"
+        },
+        {
+          "Language": "ar",
+          "LocaleKey": "ShortDescription",
+          "LocaleValue": "حذاء رجالي ضمن تشكيلة أحذية رسمية، مناسب لـالإطلالات الرسمية والمناسبات."
+        },
+        {
+          "Language": "ar",
+          "LocaleKey": "FullDescription",
+          "LocaleValue": "حذاء رجالي ضمن تشكيلة أحذية رسمية، مناسب لـالإطلالات الرسمية والمناسبات. من ماركة Stacy Adams."
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "Name",
+          "LocaleValue": "Stacy Adams Kaylor Bit Loafer Moc Toe Dress Shoes"
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "ShortDescription",
+          "LocaleValue": "Footwear for men, selected for formal outfits and occasions."
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "FullDescription",
+          "LocaleValue": "Stacy Adams Kaylor Bit Loafer Moc Toe Dress Shoes from Stacy Adams. Explore this model in the formal shoes collection."
+        }
+      ],
+      "Image": "images/0001095_stacy-adams-kaylor-bit-loafer-moc-toe-dress-shoes.webp"
+    },
+    {
+      "SKU": "KH-CAT-022",
+      "Name": "Shu Shop Elaine Pump",
+      "ShortDescription": "Footwear for women, selected for formal outfits and occasions.",
+      "FullDescription": "Shu Shop Elaine Pump from Shu Shop. Explore this model in the formal shoes collection.",
+      "Price": 70.0,
+      "ShowOnHomepage": true,
+      "DisplayOrder": 0,
+      "Categories": [
+        {
+          "Name": "Formal Shoes"
+        }
+      ],
+      "Sizes": [
+        {
+          "Name": "EU 36"
+        },
+        {
+          "Name": "EU 37"
+        },
+        {
+          "Name": "EU 38"
+        },
+        {
+          "Name": "EU 39"
+        },
+        {
+          "Name": "EU 40"
+        }
+      ],
+      "Gender": "Women",
+      "Translations": [
+        {
+          "Language": "ar",
+          "LocaleKey": "Name",
+          "LocaleValue": "حذاء نسائي | Shu Shop Elaine Pump"
+        },
+        {
+          "Language": "ar",
+          "LocaleKey": "ShortDescription",
+          "LocaleValue": "حذاء نسائي ضمن تشكيلة أحذية رسمية، مناسب لـالإطلالات الرسمية والمناسبات."
+        },
+        {
+          "Language": "ar",
+          "LocaleKey": "FullDescription",
+          "LocaleValue": "حذاء نسائي ضمن تشكيلة أحذية رسمية، مناسب لـالإطلالات الرسمية والمناسبات. من ماركة Shu Shop."
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "Name",
+          "LocaleValue": "Shu Shop Elaine Pump"
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "ShortDescription",
+          "LocaleValue": "Footwear for women, selected for formal outfits and occasions."
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "FullDescription",
+          "LocaleValue": "Shu Shop Elaine Pump from Shu Shop. Explore this model in the formal shoes collection."
+        }
+      ],
+      "Image": "images/0001096_shu-shop-elaine-pump.webp"
+    },
+    {
+      "SKU": "KH-CAT-023",
+      "Name": "VANELi Perky Slingback Pump",
+      "ShortDescription": "Footwear for women, selected for formal outfits and occasions.",
+      "FullDescription": "VANELi Perky Slingback Pump from VANELi. Explore this model in the formal shoes collection.",
+      "Price": 75.0,
+      "ShowOnHomepage": false,
+      "DisplayOrder": 0,
+      "Categories": [
+        {
+          "Name": "Formal Shoes"
+        }
+      ],
+      "Sizes": [
+        {
+          "Name": "EU 37"
+        },
+        {
+          "Name": "EU 38"
+        },
+        {
+          "Name": "EU 39"
+        },
+        {
+          "Name": "EU 40"
+        },
+        {
+          "Name": "EU 41"
+        }
+      ],
+      "Gender": "Women",
+      "Translations": [
+        {
+          "Language": "ar",
+          "LocaleKey": "Name",
+          "LocaleValue": "حذاء نسائي | VANELi Perky Slingback Pump"
+        },
+        {
+          "Language": "ar",
+          "LocaleKey": "ShortDescription",
+          "LocaleValue": "حذاء نسائي ضمن تشكيلة أحذية رسمية، مناسب لـالإطلالات الرسمية والمناسبات."
+        },
+        {
+          "Language": "ar",
+          "LocaleKey": "FullDescription",
+          "LocaleValue": "حذاء نسائي ضمن تشكيلة أحذية رسمية، مناسب لـالإطلالات الرسمية والمناسبات. من ماركة VANELi."
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "Name",
+          "LocaleValue": "VANELi Perky Slingback Pump"
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "ShortDescription",
+          "LocaleValue": "Footwear for women, selected for formal outfits and occasions."
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "FullDescription",
+          "LocaleValue": "VANELi Perky Slingback Pump from VANELi. Explore this model in the formal shoes collection."
+        }
+      ],
+      "Image": "images/0001097_vaneli-perky-slingback-pump.webp"
+    },
+    {
+      "SKU": "KH-CAT-024",
+      "Name": "Cole Haan Viana 75 Pointed Toe Pump",
+      "ShortDescription": "Footwear for women, selected for formal outfits and occasions.",
+      "FullDescription": "Cole Haan Viana 75 Pointed Toe Pump from Cole Haan. Explore this model in the formal shoes collection.",
+      "Price": 55.0,
+      "ShowOnHomepage": false,
+      "DisplayOrder": 0,
+      "Categories": [
+        {
+          "Name": "Formal Shoes"
+        }
+      ],
+      "Sizes": [
+        {
+          "Name": "EU 36"
+        },
+        {
+          "Name": "EU 37"
+        },
+        {
+          "Name": "EU 38"
+        },
+        {
+          "Name": "EU 39"
+        }
+      ],
+      "Gender": "Women",
+      "Translations": [
+        {
+          "Language": "ar",
+          "LocaleKey": "Name",
+          "LocaleValue": "حذاء نسائي | Cole Haan Viana 75 Pointed Toe Pump"
+        },
+        {
+          "Language": "ar",
+          "LocaleKey": "ShortDescription",
+          "LocaleValue": "حذاء نسائي ضمن تشكيلة أحذية رسمية، مناسب لـالإطلالات الرسمية والمناسبات."
+        },
+        {
+          "Language": "ar",
+          "LocaleKey": "FullDescription",
+          "LocaleValue": "حذاء نسائي ضمن تشكيلة أحذية رسمية، مناسب لـالإطلالات الرسمية والمناسبات. من ماركة Cole Haan."
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "Name",
+          "LocaleValue": "Cole Haan Viana 75 Pointed Toe Pump"
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "ShortDescription",
+          "LocaleValue": "Footwear for women, selected for formal outfits and occasions."
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "FullDescription",
+          "LocaleValue": "Cole Haan Viana 75 Pointed Toe Pump from Cole Haan. Explore this model in the formal shoes collection."
+        }
+      ],
+      "Image": "images/0001098_cole-haan-viana-75-pointed-toe-pump.webp"
+    },
+    {
+      "SKU": "KH-CAT-025",
+      "Name": "Easy Street Millie Pointed Toe Block Heel Pump",
+      "ShortDescription": "Footwear for women, selected for formal outfits and occasions.",
+      "FullDescription": "Easy Street Millie Pointed Toe Block Heel Pump from Easy Street. Explore this model in the formal shoes collection.",
+      "Price": 60.0,
+      "ShowOnHomepage": false,
+      "DisplayOrder": 0,
+      "Categories": [
+        {
+          "Name": "Formal Shoes"
+        }
+      ],
+      "Sizes": [
+        {
+          "Name": "EU 35"
+        },
+        {
+          "Name": "EU 36"
+        },
+        {
+          "Name": "EU 37"
+        },
+        {
+          "Name": "EU 38"
+        },
+        {
+          "Name": "EU 39"
+        }
+      ],
+      "Gender": "Women",
+      "Translations": [
+        {
+          "Language": "ar",
+          "LocaleKey": "Name",
+          "LocaleValue": "حذاء نسائي | Easy Street Millie Pointed Toe Block Heel Pump"
+        },
+        {
+          "Language": "ar",
+          "LocaleKey": "ShortDescription",
+          "LocaleValue": "حذاء نسائي ضمن تشكيلة أحذية رسمية، مناسب لـالإطلالات الرسمية والمناسبات."
+        },
+        {
+          "Language": "ar",
+          "LocaleKey": "FullDescription",
+          "LocaleValue": "حذاء نسائي ضمن تشكيلة أحذية رسمية، مناسب لـالإطلالات الرسمية والمناسبات. من ماركة Easy Street."
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "Name",
+          "LocaleValue": "Easy Street Millie Pointed Toe Block Heel Pump"
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "ShortDescription",
+          "LocaleValue": "Footwear for women, selected for formal outfits and occasions."
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "FullDescription",
+          "LocaleValue": "Easy Street Millie Pointed Toe Block Heel Pump from Easy Street. Explore this model in the formal shoes collection."
+        }
+      ],
+      "Image": "images/0001099_easy-street-millie-pointed-toe-block-heel-pump.webp"
+    },
+    {
+      "SKU": "KH-CAT-026",
+      "Name": "Easy Spirit Kaisley Slingback Pump",
+      "ShortDescription": "Footwear for women, selected for formal outfits and occasions.",
+      "FullDescription": "Easy Spirit Kaisley Slingback Pump from Easy Spirit. Explore this model in the formal shoes collection.",
+      "Price": 65.0,
+      "ShowOnHomepage": false,
+      "DisplayOrder": 0,
+      "Categories": [
+        {
+          "Name": "Formal Shoes"
+        }
+      ],
+      "Sizes": [
+        {
+          "Name": "EU 36"
+        },
+        {
+          "Name": "EU 37"
+        },
+        {
+          "Name": "EU 38"
+        },
+        {
+          "Name": "EU 39"
+        },
+        {
+          "Name": "EU 40"
+        }
+      ],
+      "Gender": "Women",
+      "Translations": [
+        {
+          "Language": "ar",
+          "LocaleKey": "Name",
+          "LocaleValue": "حذاء نسائي | Easy Spirit Kaisley Slingback Pump"
+        },
+        {
+          "Language": "ar",
+          "LocaleKey": "ShortDescription",
+          "LocaleValue": "حذاء نسائي ضمن تشكيلة أحذية رسمية، مناسب لـالإطلالات الرسمية والمناسبات."
+        },
+        {
+          "Language": "ar",
+          "LocaleKey": "FullDescription",
+          "LocaleValue": "حذاء نسائي ضمن تشكيلة أحذية رسمية، مناسب لـالإطلالات الرسمية والمناسبات. من ماركة Easy Spirit."
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "Name",
+          "LocaleValue": "Easy Spirit Kaisley Slingback Pump"
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "ShortDescription",
+          "LocaleValue": "Footwear for women, selected for formal outfits and occasions."
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "FullDescription",
+          "LocaleValue": "Easy Spirit Kaisley Slingback Pump from Easy Spirit. Explore this model in the formal shoes collection."
+        }
+      ],
+      "Image": "images/0001100_easy-spirit-kaisley-slingback-pump.webp"
+    },
+    {
+      "SKU": "KH-CAT-027",
+      "Name": "Bella Vita Malani Kitten Heel Pump",
+      "ShortDescription": "Footwear for women, selected for formal outfits and occasions.",
+      "FullDescription": "Bella Vita Malani Kitten Heel Pump from Bella Vita. Explore this model in the formal shoes collection.",
+      "Price": 70.0,
+      "ShowOnHomepage": false,
+      "DisplayOrder": 0,
+      "Categories": [
+        {
+          "Name": "Formal Shoes"
+        }
+      ],
+      "Sizes": [
+        {
+          "Name": "EU 37"
+        },
+        {
+          "Name": "EU 38"
+        },
+        {
+          "Name": "EU 39"
+        },
+        {
+          "Name": "EU 40"
+        },
+        {
+          "Name": "EU 41"
+        }
+      ],
+      "Gender": "Women",
+      "Translations": [
+        {
+          "Language": "ar",
+          "LocaleKey": "Name",
+          "LocaleValue": "حذاء نسائي | Bella Vita Malani Kitten Heel Pump"
+        },
+        {
+          "Language": "ar",
+          "LocaleKey": "ShortDescription",
+          "LocaleValue": "حذاء نسائي ضمن تشكيلة أحذية رسمية، مناسب لـالإطلالات الرسمية والمناسبات."
+        },
+        {
+          "Language": "ar",
+          "LocaleKey": "FullDescription",
+          "LocaleValue": "حذاء نسائي ضمن تشكيلة أحذية رسمية، مناسب لـالإطلالات الرسمية والمناسبات. من ماركة Bella Vita."
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "Name",
+          "LocaleValue": "Bella Vita Malani Kitten Heel Pump"
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "ShortDescription",
+          "LocaleValue": "Footwear for women, selected for formal outfits and occasions."
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "FullDescription",
+          "LocaleValue": "Bella Vita Malani Kitten Heel Pump from Bella Vita. Explore this model in the formal shoes collection."
+        }
+      ],
+      "Image": "images/0001101_bella-vita-malani-kitten-heel-pump.webp"
+    },
+    {
+      "SKU": "KH-CAT-028",
+      "Name": "Easy Street Cristiny Round Toe Pump",
+      "ShortDescription": "Footwear for women, selected for formal outfits and occasions.",
+      "FullDescription": "Easy Street Cristiny Round Toe Pump from Easy Street. Explore this model in the formal shoes collection.",
+      "Price": 75.0,
+      "ShowOnHomepage": false,
+      "DisplayOrder": 0,
+      "Categories": [
+        {
+          "Name": "Formal Shoes"
+        }
+      ],
+      "Sizes": [
+        {
+          "Name": "EU 36"
+        },
+        {
+          "Name": "EU 37"
+        },
+        {
+          "Name": "EU 38"
+        },
+        {
+          "Name": "EU 39"
+        }
+      ],
+      "Gender": "Women",
+      "Translations": [
+        {
+          "Language": "ar",
+          "LocaleKey": "Name",
+          "LocaleValue": "حذاء نسائي | Easy Street Cristiny Round Toe Pump"
+        },
+        {
+          "Language": "ar",
+          "LocaleKey": "ShortDescription",
+          "LocaleValue": "حذاء نسائي ضمن تشكيلة أحذية رسمية، مناسب لـالإطلالات الرسمية والمناسبات."
+        },
+        {
+          "Language": "ar",
+          "LocaleKey": "FullDescription",
+          "LocaleValue": "حذاء نسائي ضمن تشكيلة أحذية رسمية، مناسب لـالإطلالات الرسمية والمناسبات. من ماركة Easy Street."
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "Name",
+          "LocaleValue": "Easy Street Cristiny Round Toe Pump"
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "ShortDescription",
+          "LocaleValue": "Footwear for women, selected for formal outfits and occasions."
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "FullDescription",
+          "LocaleValue": "Easy Street Cristiny Round Toe Pump from Easy Street. Explore this model in the formal shoes collection."
+        }
+      ],
+      "Image": "images/0001102_easy-street-cristiny-round-toe-pump.webp"
+    },
+    {
+      "SKU": "KH-CAT-029",
+      "Name": "Bella Vita Marigold Jewel Knot Pump",
+      "ShortDescription": "Footwear for women, selected for formal outfits and occasions.",
+      "FullDescription": "Bella Vita Marigold Jewel Knot Pump from Bella Vita. Explore this model in the formal shoes collection.",
+      "Price": 55.0,
+      "ShowOnHomepage": false,
+      "DisplayOrder": 0,
+      "Categories": [
+        {
+          "Name": "Formal Shoes"
+        }
+      ],
+      "Sizes": [
+        {
+          "Name": "EU 35"
+        },
+        {
+          "Name": "EU 36"
+        },
+        {
+          "Name": "EU 37"
+        },
+        {
+          "Name": "EU 38"
+        },
+        {
+          "Name": "EU 39"
+        }
+      ],
+      "Gender": "Women",
+      "Translations": [
+        {
+          "Language": "ar",
+          "LocaleKey": "Name",
+          "LocaleValue": "حذاء نسائي | Bella Vita Marigold Jewel Knot Pump"
+        },
+        {
+          "Language": "ar",
+          "LocaleKey": "ShortDescription",
+          "LocaleValue": "حذاء نسائي ضمن تشكيلة أحذية رسمية، مناسب لـالإطلالات الرسمية والمناسبات."
+        },
+        {
+          "Language": "ar",
+          "LocaleKey": "FullDescription",
+          "LocaleValue": "حذاء نسائي ضمن تشكيلة أحذية رسمية، مناسب لـالإطلالات الرسمية والمناسبات. من ماركة Bella Vita."
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "Name",
+          "LocaleValue": "Bella Vita Marigold Jewel Knot Pump"
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "ShortDescription",
+          "LocaleValue": "Footwear for women, selected for formal outfits and occasions."
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "FullDescription",
+          "LocaleValue": "Bella Vita Marigold Jewel Knot Pump from Bella Vita. Explore this model in the formal shoes collection."
+        }
+      ],
+      "Image": "images/0001103_bella-vita-marigold-jewel-knot-pump.webp"
+    },
+    {
+      "SKU": "KH-CAT-030",
+      "Name": "diadora Corsa Running Shoe",
+      "ShortDescription": "Footwear for men, selected for sport and training.",
+      "FullDescription": "diadora Corsa Running Shoe from diadora. Explore this model in the sports shoes collection.",
+      "Price": 54.0,
+      "ShowOnHomepage": false,
+      "DisplayOrder": 0,
+      "Categories": [
+        {
+          "Name": "Sports Shoes"
+        }
+      ],
+      "Sizes": [
+        {
+          "Name": "EU 40"
+        },
+        {
+          "Name": "EU 41"
+        },
+        {
+          "Name": "EU 42"
+        },
+        {
+          "Name": "EU 43"
+        },
+        {
+          "Name": "EU 44"
+        },
+        {
+          "Name": "EU 45"
+        }
+      ],
+      "Gender": "Men",
+      "Translations": [
+        {
+          "Language": "ar",
+          "LocaleKey": "Name",
+          "LocaleValue": "حذاء رجالي | diadora Corsa Running Shoe"
+        },
+        {
+          "Language": "ar",
+          "LocaleKey": "ShortDescription",
+          "LocaleValue": "حذاء رجالي ضمن تشكيلة أحذية رياضية، مناسب لـالرياضة والتمارين."
+        },
+        {
+          "Language": "ar",
+          "LocaleKey": "FullDescription",
+          "LocaleValue": "حذاء رجالي ضمن تشكيلة أحذية رياضية، مناسب لـالرياضة والتمارين. من ماركة diadora."
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "Name",
+          "LocaleValue": "diadora Corsa Running Shoe"
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "ShortDescription",
+          "LocaleValue": "Footwear for men, selected for sport and training."
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "FullDescription",
+          "LocaleValue": "diadora Corsa Running Shoe from diadora. Explore this model in the sports shoes collection."
+        }
+      ],
+      "Image": "images/0001104_diadora-corsa-running-shoe.webp"
+    },
+    {
+      "SKU": "KH-CAT-031",
+      "Name": "adidas Ubounce DNA Shoes",
+      "ShortDescription": "Footwear for men, selected for sport and training.",
+      "FullDescription": "adidas Ubounce DNA Shoes from adidas. Explore this model in the sports shoes collection.",
+      "Price": 59.0,
+      "ShowOnHomepage": true,
+      "DisplayOrder": 0,
+      "Categories": [
+        {
+          "Name": "Sports Shoes"
+        }
+      ],
+      "Sizes": [
+        {
+          "Name": "EU 41"
+        },
+        {
+          "Name": "EU 42"
+        },
+        {
+          "Name": "EU 43"
+        },
+        {
+          "Name": "EU 44"
+        },
+        {
+          "Name": "EU 45"
+        },
+        {
+          "Name": "EU 46"
+        }
+      ],
+      "Gender": "Men",
+      "Translations": [
+        {
+          "Language": "ar",
+          "LocaleKey": "Name",
+          "LocaleValue": "حذاء رجالي | adidas Ubounce DNA Shoes"
+        },
+        {
+          "Language": "ar",
+          "LocaleKey": "ShortDescription",
+          "LocaleValue": "حذاء رجالي ضمن تشكيلة أحذية رياضية، مناسب لـالرياضة والتمارين."
+        },
+        {
+          "Language": "ar",
+          "LocaleKey": "FullDescription",
+          "LocaleValue": "حذاء رجالي ضمن تشكيلة أحذية رياضية، مناسب لـالرياضة والتمارين. من ماركة adidas."
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "Name",
+          "LocaleValue": "adidas Ubounce DNA Shoes"
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "ShortDescription",
+          "LocaleValue": "Footwear for men, selected for sport and training."
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "FullDescription",
+          "LocaleValue": "adidas Ubounce DNA Shoes from adidas. Explore this model in the sports shoes collection."
+        }
+      ],
+      "Image": "images/0001105_adidas-ubounce-dna-shoes.webp"
+    },
+    {
+      "SKU": "KH-CAT-032",
+      "Name": "Altra Paradigm 7 Running Shoe",
+      "ShortDescription": "Footwear for men, selected for sport and training.",
+      "FullDescription": "Altra Paradigm 7 Running Shoe from Altra. Explore this model in the sports shoes collection.",
+      "Price": 64.0,
+      "ShowOnHomepage": false,
+      "DisplayOrder": 0,
+      "Categories": [
+        {
+          "Name": "Sports Shoes"
+        }
+      ],
+      "Sizes": [
+        {
+          "Name": "EU 40"
+        },
+        {
+          "Name": "EU 41"
+        },
+        {
+          "Name": "EU 42"
+        },
+        {
+          "Name": "EU 43"
+        },
+        {
+          "Name": "EU 44"
+        }
+      ],
+      "Gender": "Men",
+      "Translations": [
+        {
+          "Language": "ar",
+          "LocaleKey": "Name",
+          "LocaleValue": "حذاء رجالي | Altra Paradigm 7 Running Shoe"
+        },
+        {
+          "Language": "ar",
+          "LocaleKey": "ShortDescription",
+          "LocaleValue": "حذاء رجالي ضمن تشكيلة أحذية رياضية، مناسب لـالرياضة والتمارين."
+        },
+        {
+          "Language": "ar",
+          "LocaleKey": "FullDescription",
+          "LocaleValue": "حذاء رجالي ضمن تشكيلة أحذية رياضية، مناسب لـالرياضة والتمارين. من ماركة Altra."
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "Name",
+          "LocaleValue": "Altra Paradigm 7 Running Shoe"
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "ShortDescription",
+          "LocaleValue": "Footwear for men, selected for sport and training."
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "FullDescription",
+          "LocaleValue": "Altra Paradigm 7 Running Shoe from Altra. Explore this model in the sports shoes collection."
+        }
+      ],
+      "Image": "images/0001106_altra-paradigm-7-running-shoe.webp"
+    },
+    {
+      "SKU": "KH-CAT-033",
+      "Name": "Salomon XA Pro 3D V9 GTX Trail Running Shoes",
+      "ShortDescription": "Footwear for men, selected for sport and training.",
+      "FullDescription": "Salomon XA Pro 3D V9 GTX Trail Running Shoes from Salomon. Explore this model in the sports shoes collection.",
+      "Price": 69.0,
+      "ShowOnHomepage": false,
+      "DisplayOrder": 0,
+      "Categories": [
+        {
+          "Name": "Sports Shoes"
+        }
+      ],
+      "Sizes": [
+        {
+          "Name": "EU 39"
+        },
+        {
+          "Name": "EU 40"
+        },
+        {
+          "Name": "EU 41"
+        },
+        {
+          "Name": "EU 42"
+        },
+        {
+          "Name": "EU 43"
+        },
+        {
+          "Name": "EU 44"
+        }
+      ],
+      "Gender": "Men",
+      "Translations": [
+        {
+          "Language": "ar",
+          "LocaleKey": "Name",
+          "LocaleValue": "حذاء رجالي | Salomon XA Pro 3D V9 GTX Trail Running Shoes"
+        },
+        {
+          "Language": "ar",
+          "LocaleKey": "ShortDescription",
+          "LocaleValue": "حذاء رجالي ضمن تشكيلة أحذية رياضية، مناسب لـالرياضة والتمارين."
+        },
+        {
+          "Language": "ar",
+          "LocaleKey": "FullDescription",
+          "LocaleValue": "حذاء رجالي ضمن تشكيلة أحذية رياضية، مناسب لـالرياضة والتمارين. من ماركة Salomon."
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "Name",
+          "LocaleValue": "Salomon XA Pro 3D V9 GTX Trail Running Shoes"
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "ShortDescription",
+          "LocaleValue": "Footwear for men, selected for sport and training."
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "FullDescription",
+          "LocaleValue": "Salomon XA Pro 3D V9 GTX Trail Running Shoes from Salomon. Explore this model in the sports shoes collection."
+        }
+      ],
+      "Image": "images/0001107_salomon-xa-pro-3d-v9-gtx-trail-running-shoes.webp"
+    },
+    {
+      "SKU": "KH-CAT-034",
+      "Name": "PUMA Scend Pro Running Shoes",
+      "ShortDescription": "Footwear for men, selected for sport and training.",
+      "FullDescription": "PUMA Scend Pro Running Shoes from PUMA. Explore this model in the sports shoes collection.",
+      "Price": 49.0,
+      "ShowOnHomepage": false,
+      "DisplayOrder": 0,
+      "Categories": [
+        {
+          "Name": "Sports Shoes"
+        }
+      ],
+      "Sizes": [
+        {
+          "Name": "EU 40"
+        },
+        {
+          "Name": "EU 41"
+        },
+        {
+          "Name": "EU 42"
+        },
+        {
+          "Name": "EU 43"
+        },
+        {
+          "Name": "EU 44"
+        },
+        {
+          "Name": "EU 45"
+        }
+      ],
+      "Gender": "Men",
+      "Translations": [
+        {
+          "Language": "ar",
+          "LocaleKey": "Name",
+          "LocaleValue": "حذاء رجالي | PUMA Scend Pro Running Shoes"
+        },
+        {
+          "Language": "ar",
+          "LocaleKey": "ShortDescription",
+          "LocaleValue": "حذاء رجالي ضمن تشكيلة أحذية رياضية، مناسب لـالرياضة والتمارين."
+        },
+        {
+          "Language": "ar",
+          "LocaleKey": "FullDescription",
+          "LocaleValue": "حذاء رجالي ضمن تشكيلة أحذية رياضية، مناسب لـالرياضة والتمارين. من ماركة PUMA."
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "Name",
+          "LocaleValue": "PUMA Scend Pro Running Shoes"
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "ShortDescription",
+          "LocaleValue": "Footwear for men, selected for sport and training."
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "FullDescription",
+          "LocaleValue": "PUMA Scend Pro Running Shoes from PUMA. Explore this model in the sports shoes collection."
+        }
+      ],
+      "Image": "images/0001108_puma-scend-pro-running-shoes.webp"
+    },
+    {
+      "SKU": "KH-CAT-035",
+      "Name": "Saucony Guide 16 Wide Running Shoes",
+      "ShortDescription": "Footwear for men, selected for sport and training.",
+      "FullDescription": "Saucony Guide 16 Wide Running Shoes from Saucony. Explore this model in the sports shoes collection.",
+      "Price": 54.0,
+      "ShowOnHomepage": false,
+      "DisplayOrder": 0,
+      "Categories": [
+        {
+          "Name": "Sports Shoes"
+        }
+      ],
+      "Sizes": [
+        {
+          "Name": "EU 41"
+        },
+        {
+          "Name": "EU 42"
+        },
+        {
+          "Name": "EU 43"
+        },
+        {
+          "Name": "EU 44"
+        },
+        {
+          "Name": "EU 45"
+        },
+        {
+          "Name": "EU 46"
+        }
+      ],
+      "Gender": "Men",
+      "Translations": [
+        {
+          "Language": "ar",
+          "LocaleKey": "Name",
+          "LocaleValue": "حذاء رجالي | Saucony Guide 16 Wide Running Shoes"
+        },
+        {
+          "Language": "ar",
+          "LocaleKey": "ShortDescription",
+          "LocaleValue": "حذاء رجالي ضمن تشكيلة أحذية رياضية، مناسب لـالرياضة والتمارين."
+        },
+        {
+          "Language": "ar",
+          "LocaleKey": "FullDescription",
+          "LocaleValue": "حذاء رجالي ضمن تشكيلة أحذية رياضية، مناسب لـالرياضة والتمارين. من ماركة Saucony."
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "Name",
+          "LocaleValue": "Saucony Guide 16 Wide Running Shoes"
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "ShortDescription",
+          "LocaleValue": "Footwear for men, selected for sport and training."
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "FullDescription",
+          "LocaleValue": "Saucony Guide 16 Wide Running Shoes from Saucony. Explore this model in the sports shoes collection."
+        }
+      ],
+      "Image": "images/0001109_saucony-guide-16-wide-running-shoes.webp"
+    },
+    {
+      "SKU": "KH-CAT-036",
+      "Name": "Skechers Max Cushioning Endeavour Kauska Running Shoes",
+      "ShortDescription": "Footwear for men, selected for sport and training.",
+      "FullDescription": "Skechers Max Cushioning Endeavour Kauska Running Shoes from Skechers. Explore this model in the sports shoes collection.",
+      "Price": 59.0,
+      "ShowOnHomepage": false,
+      "DisplayOrder": 0,
+      "Categories": [
+        {
+          "Name": "Sports Shoes"
+        }
+      ],
+      "Sizes": [
+        {
+          "Name": "EU 40"
+        },
+        {
+          "Name": "EU 41"
+        },
+        {
+          "Name": "EU 42"
+        },
+        {
+          "Name": "EU 43"
+        },
+        {
+          "Name": "EU 44"
+        }
+      ],
+      "Gender": "Men",
+      "Translations": [
+        {
+          "Language": "ar",
+          "LocaleKey": "Name",
+          "LocaleValue": "حذاء رجالي | Skechers Max Cushioning Endeavour Kauska Running Shoes"
+        },
+        {
+          "Language": "ar",
+          "LocaleKey": "ShortDescription",
+          "LocaleValue": "حذاء رجالي ضمن تشكيلة أحذية رياضية، مناسب لـالرياضة والتمارين."
+        },
+        {
+          "Language": "ar",
+          "LocaleKey": "FullDescription",
+          "LocaleValue": "حذاء رجالي ضمن تشكيلة أحذية رياضية، مناسب لـالرياضة والتمارين. من ماركة Skechers."
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "Name",
+          "LocaleValue": "Skechers Max Cushioning Endeavour Kauska Running Shoes"
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "ShortDescription",
+          "LocaleValue": "Footwear for men, selected for sport and training."
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "FullDescription",
+          "LocaleValue": "Skechers Max Cushioning Endeavour Kauska Running Shoes from Skechers. Explore this model in the sports shoes collection."
+        }
+      ],
+      "Image": "images/0001110_skechers-max-cushioning-endeavour-kauska-running-shoes.webp"
+    },
+    {
+      "SKU": "KH-CAT-037",
+      "Name": "Merrell Nova 4 Trail Running Shoes",
+      "ShortDescription": "Footwear for men, selected for sport and training.",
+      "FullDescription": "Merrell Nova 4 Trail Running Shoes from Merrell. Explore this model in the sports shoes collection.",
+      "Price": 64.0,
+      "ShowOnHomepage": false,
+      "DisplayOrder": 0,
+      "Categories": [
+        {
+          "Name": "Sports Shoes"
+        }
+      ],
+      "Sizes": [
+        {
+          "Name": "EU 39"
+        },
+        {
+          "Name": "EU 40"
+        },
+        {
+          "Name": "EU 41"
+        },
+        {
+          "Name": "EU 42"
+        },
+        {
+          "Name": "EU 43"
+        },
+        {
+          "Name": "EU 44"
+        }
+      ],
+      "Gender": "Men",
+      "Translations": [
+        {
+          "Language": "ar",
+          "LocaleKey": "Name",
+          "LocaleValue": "حذاء رجالي | Merrell Nova 4 Trail Running Shoes"
+        },
+        {
+          "Language": "ar",
+          "LocaleKey": "ShortDescription",
+          "LocaleValue": "حذاء رجالي ضمن تشكيلة أحذية رياضية، مناسب لـالرياضة والتمارين."
+        },
+        {
+          "Language": "ar",
+          "LocaleKey": "FullDescription",
+          "LocaleValue": "حذاء رجالي ضمن تشكيلة أحذية رياضية، مناسب لـالرياضة والتمارين. من ماركة Merrell."
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "Name",
+          "LocaleValue": "Merrell Nova 4 Trail Running Shoes"
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "ShortDescription",
+          "LocaleValue": "Footwear for men, selected for sport and training."
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "FullDescription",
+          "LocaleValue": "Merrell Nova 4 TrailRunning Shoes from Merrell. Explore this model in the sports shoes collection."
+        }
+      ],
+      "Image": "images/0001111_merrell-nova-4-trail-running-shoes.webp"
+    },
+    {
+      "SKU": "KH-CAT-038",
+      "Name": "adidas Supernova Rise Wide Shoes",
+      "ShortDescription": "Footwear for women, selected for sport and training.",
+      "FullDescription": "adidas Supernova Rise Wide Shoes from adidas. Explore this model in the sports shoes collection.",
+      "Price": 69.0,
+      "ShowOnHomepage": false,
+      "DisplayOrder": 0,
+      "Categories": [
+        {
+          "Name": "Sports Shoes"
+        }
+      ],
+      "Sizes": [
+        {
+          "Name": "EU 36"
+        },
+        {
+          "Name": "EU 37"
+        },
+        {
+          "Name": "EU 38"
+        },
+        {
+          "Name": "EU 39"
+        },
+        {
+          "Name": "EU 40"
+        }
+      ],
+      "Gender": "Women",
+      "Translations": [
+        {
+          "Language": "ar",
+          "LocaleKey": "Name",
+          "LocaleValue": "حذاء نسائي | adidas Supernova Rise Wide Shoes"
+        },
+        {
+          "Language": "ar",
+          "LocaleKey": "ShortDescription",
+          "LocaleValue": "حذاء نسائي ضمن تشكيلة أحذية رياضية، مناسب لـالرياضة والتمارين."
+        },
+        {
+          "Language": "ar",
+          "LocaleKey": "FullDescription",
+          "LocaleValue": "حذاء نسائي ضمن تشكيلة أحذية رياضية، مناسب لـالرياضة والتمارين. من ماركة adidas."
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "Name",
+          "LocaleValue": "adidas Supernova Rise Wide Shoes"
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "ShortDescription",
+          "LocaleValue": "Footwear for women, selected for sport and training."
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "FullDescription",
+          "LocaleValue": "adidas Supernova Rise Wide Shoes from adidas. Explore this model in the sports shoes collection."
+        }
+      ],
+      "Image": "images/0001112_adidas-supernova-rise-wide-shoes.webp"
+    },
+    {
+      "SKU": "KH-CAT-039",
+      "Name": "Saucony Excursion TR17 Running Shoes",
+      "ShortDescription": "Footwear for women, selected for sport and training.",
+      "FullDescription": "Saucony Excursion TR17 Running Shoes from Saucony. Explore this model in the sports shoes collection.",
+      "Price": 49.0,
+      "ShowOnHomepage": false,
+      "DisplayOrder": 0,
+      "Categories": [
+        {
+          "Name": "Sports Shoes"
+        }
+      ],
+      "Sizes": [
+        {
+          "Name": "EU 37"
+        },
+        {
+          "Name": "EU 38"
+        },
+        {
+          "Name": "EU 39"
+        },
+        {
+          "Name": "EU 40"
+        },
+        {
+          "Name": "EU 41"
+        }
+      ],
+      "Gender": "Women",
+      "Translations": [
+        {
+          "Language": "ar",
+          "LocaleKey": "Name",
+          "LocaleValue": "حذاء نسائي | Saucony Excursion TR17 Running Shoes"
+        },
+        {
+          "Language": "ar",
+          "LocaleKey": "ShortDescription",
+          "LocaleValue": "حذاء نسائي ضمن تشكيلة أحذية رياضية، مناسب لـالرياضة والتمارين."
+        },
+        {
+          "Language": "ar",
+          "LocaleKey": "FullDescription",
+          "LocaleValue": "حذاء نسائي ضمن تشكيلة أحذية رياضية، مناسب لـالرياضة والتمارين. من ماركة Saucony."
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "Name",
+          "LocaleValue": "Saucony Excursion TR17 Running Shoes"
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "ShortDescription",
+          "LocaleValue": "Footwear for women, selected for sport and training."
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "FullDescription",
+          "LocaleValue": "Saucony Excursion TR17 Running Shoes from Saucony. Explore this model in the sports shoes collection."
+        }
+      ],
+      "Image": "images/0001113_saucony-excursion-tr17-running-shoes.webp"
+    },
+    {
+      "SKU": "KH-CAT-040",
+      "Name": "Altra Torin 8 Running Shoe",
+      "ShortDescription": "Footwear for women, selected for sport and training.",
+      "FullDescription": "Altra Torin 8 Running Shoe from Altra. Explore this model in the sports shoes collection.",
+      "Price": 54.0,
+      "ShowOnHomepage": false,
+      "DisplayOrder": 0,
+      "Categories": [
+        {
+          "Name": "Sports Shoes"
+        }
+      ],
+      "Sizes": [
+        {
+          "Name": "EU 36"
+        },
+        {
+          "Name": "EU 37"
+        },
+        {
+          "Name": "EU 38"
+        },
+        {
+          "Name": "EU 39"
+        }
+      ],
+      "Gender": "Women",
+      "Translations": [
+        {
+          "Language": "ar",
+          "LocaleKey": "Name",
+          "LocaleValue": "حذاء نسائي | Altra Torin 8 Running Shoe"
+        },
+        {
+          "Language": "ar",
+          "LocaleKey": "ShortDescription",
+          "LocaleValue": "حذاء نسائي ضمن تشكيلة أحذية رياضية، مناسب لـالرياضة والتمارين."
+        },
+        {
+          "Language": "ar",
+          "LocaleKey": "FullDescription",
+          "LocaleValue": "حذاء نسائي ضمن تشكيلة أحذية رياضية، مناسب لـالرياضة والتمارين. من ماركة Altra."
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "Name",
+          "LocaleValue": "Altra Torin 8 Running Shoe"
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "ShortDescription",
+          "LocaleValue": "Footwear for women, selected for sport and training."
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "FullDescription",
+          "LocaleValue": "Altra Torin 8 Running Shoe from Altra. Explore this model in the sports shoes collection."
+        }
+      ],
+      "Image": "images/0001114_altra-torin-8-running-shoe.webp"
+    },
+    {
+      "SKU": "KH-CAT-041",
+      "Name": "Skechers Aero Burst Performance Running Shoes",
+      "ShortDescription": "Footwear for women, selected for sport and training.",
+      "FullDescription": "Skechers Aero Burst Performance Running Shoes from Skechers. Explore this model in the sports shoes collection.",
+      "Price": 59.0,
+      "ShowOnHomepage": false,
+      "DisplayOrder": 0,
+      "Categories": [
+        {
+          "Name": "Sports Shoes"
+        }
+      ],
+      "Sizes": [
+        {
+          "Name": "EU 35"
+        },
+        {
+          "Name": "EU 36"
+        },
+        {
+          "Name": "EU 37"
+        },
+        {
+          "Name": "EU 38"
+        },
+        {
+          "Name": "EU 39"
+        }
+      ],
+      "Gender": "Women",
+      "Translations": [
+        {
+          "Language": "ar",
+          "LocaleKey": "Name",
+          "LocaleValue": "حذاء نسائي | Skechers Aero Burst Performance Running Shoes"
+        },
+        {
+          "Language": "ar",
+          "LocaleKey": "ShortDescription",
+          "LocaleValue": "حذاء نسائي ضمن تشكيلة أحذية رياضية، مناسب لـالرياضة والتمارين."
+        },
+        {
+          "Language": "ar",
+          "LocaleKey": "FullDescription",
+          "LocaleValue": "حذاء نسائي ضمن تشكيلة أحذية رياضية، مناسب لـالرياضة والتمارين. من ماركة Skechers."
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "Name",
+          "LocaleValue": "Skechers Aero Burst Performance Running Shoes"
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "ShortDescription",
+          "LocaleValue": "Footwear for women, selected for sport and training."
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "FullDescription",
+          "LocaleValue": "Skechers Aero Burst Performance Running Shoes from Skechers. Explore this model in the sports shoes collection."
+        }
+      ],
+      "Image": "images/0001115_skechers-aero-burst-performance-running-shoes.webp"
+    },
+    {
+      "SKU": "KH-CAT-042",
+      "Name": "PUMA Softride Sera Running Shoe",
+      "ShortDescription": "Footwear for women, selected for sport and training.",
+      "FullDescription": "PUMA Softride Sera Running Shoe from PUMA. Explore this model in the sports shoes collection.",
+      "Price": 64.0,
+      "ShowOnHomepage": false,
+      "DisplayOrder": 0,
+      "Categories": [
+        {
+          "Name": "Sports Shoes"
+        }
+      ],
+      "Sizes": [
+        {
+          "Name": "EU 36"
+        },
+        {
+          "Name": "EU 37"
+        },
+        {
+          "Name": "EU 38"
+        },
+        {
+          "Name": "EU 39"
+        },
+        {
+          "Name": "EU 40"
+        }
+      ],
+      "Gender": "Women",
+      "Translations": [
+        {
+          "Language": "ar",
+          "LocaleKey": "Name",
+          "LocaleValue": "حذاء نسائي | PUMA Softride Sera Running Shoe"
+        },
+        {
+          "Language": "ar",
+          "LocaleKey": "ShortDescription",
+          "LocaleValue": "حذاء نسائي ضمن تشكيلة أحذية رياضية، مناسب لـالرياضة والتمارين."
+        },
+        {
+          "Language": "ar",
+          "LocaleKey": "FullDescription",
+          "LocaleValue": "حذاء نسائي ضمن تشكيلة أحذية رياضية، مناسب لـالرياضة والتمارين. من ماركة PUMA."
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "Name",
+          "LocaleValue": "PUMA Softride Sera Running Shoe"
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "ShortDescription",
+          "LocaleValue": "Footwear for women, selected for sport and training."
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "FullDescription",
+          "LocaleValue": "PUMA Softride Sera Running Shoe from PUMA. Explore this model in the sports shoes collection."
+        }
+      ],
+      "Image": "images/0001116_puma-softride-sera-running-shoe.webp"
+    },
+    {
+      "SKU": "KH-CAT-043",
+      "Name": "Under Armour Assert 11 Running Shoes",
+      "ShortDescription": "Footwear for women, selected for sport and training.",
+      "FullDescription": "Under Armour Assert 11 Running Shoes from Under Armour. Explore this model in the sports shoes collection.",
+      "Price": 69.0,
+      "ShowOnHomepage": false,
+      "DisplayOrder": 0,
+      "Categories": [
+        {
+          "Name": "Sports Shoes"
+        }
+      ],
+      "Sizes": [
+        {
+          "Name": "EU 37"
+        },
+        {
+          "Name": "EU 38"
+        },
+        {
+          "Name": "EU 39"
+        },
+        {
+          "Name": "EU 40"
+        },
+        {
+          "Name": "EU 41"
+        }
+      ],
+      "Gender": "Women",
+      "Translations": [
+        {
+          "Language": "ar",
+          "LocaleKey": "Name",
+          "LocaleValue": "حذاء نسائي | Under Armour Assert 11 Running Shoes"
+        },
+        {
+          "Language": "ar",
+          "LocaleKey": "ShortDescription",
+          "LocaleValue": "حذاء نسائي ضمن تشكيلة أحذية رياضية، مناسب لـالرياضة والتمارين."
+        },
+        {
+          "Language": "ar",
+          "LocaleKey": "FullDescription",
+          "LocaleValue": "حذاء نسائي ضمن تشكيلة أحذية رياضية، مناسب لـالرياضة والتمارين. من ماركة Under Armour."
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "Name",
+          "LocaleValue": "Under Armour Assert 11 Running Shoes"
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "ShortDescription",
+          "LocaleValue": "Footwear for women, selected for sport and training."
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "FullDescription",
+          "LocaleValue": "Under Armour Assert 11 Running Shoes from Under Armour. Explore this model in the sports shoes collection."
+        }
+      ],
+      "Image": "images/0001117_under-armour-assert-11-running-shoes.webp"
+    },
+    {
+      "SKU": "KH-CAT-044",
+      "Name": "Saucony Kinvara 16 Running Shoes",
+      "ShortDescription": "Footwear for women, selected for sport and training.",
+      "FullDescription": "Saucony Kinvara 16 Running Shoes from Saucony. Explore this model in the sports shoes collection.",
+      "Price": 49.0,
+      "ShowOnHomepage": false,
+      "DisplayOrder": 0,
+      "Categories": [
+        {
+          "Name": "Sports Shoes"
+        }
+      ],
+      "Sizes": [
+        {
+          "Name": "EU 36"
+        },
+        {
+          "Name": "EU 37"
+        },
+        {
+          "Name": "EU 38"
+        },
+        {
+          "Name": "EU 39"
+        }
+      ],
+      "Gender": "Women",
+      "Translations": [
+        {
+          "Language": "ar",
+          "LocaleKey": "Name",
+          "LocaleValue": "حذاء نسائي | Saucony Kinvara 16 Running Shoes"
+        },
+        {
+          "Language": "ar",
+          "LocaleKey": "ShortDescription",
+          "LocaleValue": "حذاء نسائي ضمن تشكيلة أحذية رياضية، مناسب لـالرياضة والتمارين."
+        },
+        {
+          "Language": "ar",
+          "LocaleKey": "FullDescription",
+          "LocaleValue": "حذاء نسائي ضمن تشكيلة أحذية رياضية، مناسب لـالرياضة والتمارين. من ماركة Saucony."
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "Name",
+          "LocaleValue": "Saucony Kinvara 16 Running Shoes"
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "ShortDescription",
+          "LocaleValue": "Footwear for women, selected for sport and training."
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "FullDescription",
+          "LocaleValue": "Saucony Kinvara 16 Running Shoes from Saucony. Explore this model in the sports shoes collection."
+        }
+      ],
+      "Image": "images/0001118_saucony-kinvara-16-running-shoes.webp"
+    },
+    {
+      "SKU": "KH-CAT-045",
+      "Name": "adidas Terrex Freehiker SL Gore-Tex Hiking Shoes",
+      "ShortDescription": "Footwear for men, selected for hiking and time outdoors.",
+      "FullDescription": "adidas Terrex Freehiker SL Gore-Tex Hiking Shoes from adidas. Explore this model in the hiking shoes collection.",
+      "Price": 70.0,
+      "ShowOnHomepage": false,
+      "DisplayOrder": 0,
+      "Categories": [
+        {
+          "Name": "Hiking Shoes"
+        }
+      ],
+      "Sizes": [
+        {
+          "Name": "EU 39"
+        },
+        {
+          "Name": "EU 40"
+        },
+        {
+          "Name": "EU 41"
+        },
+        {
+          "Name": "EU 42"
+        },
+        {
+          "Name": "EU 43"
+        },
+        {
+          "Name": "EU 44"
+        }
+      ],
+      "Gender": "Men",
+      "Translations": [
+        {
+          "Language": "ar",
+          "LocaleKey": "Name",
+          "LocaleValue": "حذاء رجالي | adidas Terrex Freehiker SL Gore-Tex Hiking Shoes"
+        },
+        {
+          "Language": "ar",
+          "LocaleKey": "ShortDescription",
+          "LocaleValue": "حذاء رجالي ضمن تشكيلة أحذية الهايكنغ، مناسب لـالمشي والرحلات الخارجية."
+        },
+        {
+          "Language": "ar",
+          "LocaleKey": "FullDescription",
+          "LocaleValue": "حذاء رجالي ضمن تشكيلة أحذية الهايكنغ، مناسب لـالمشي والرحلات الخارجية. من ماركة adidas."
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "Name",
+          "LocaleValue": "adidas Terrex Freehiker SL Gore-Tex Hiking Shoes"
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "ShortDescription",
+          "LocaleValue": "Footwear for men, selected for hiking and time outdoors."
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "FullDescription",
+          "LocaleValue": "adidas Terrex Freehiker SL Gore-Tex Hiking Shoes from adidas. Explore this model in the hiking shoes collection."
+        }
+      ],
+      "Image": "images/0001119_adidas-terrex-freehiker-sl-gore-tex-hiking-shoes.webp"
+    },
+    {
+      "SKU": "KH-CAT-046",
+      "Name": "Skechers Slip-ins Waterproof Relaxed Fit Glide Step Randell Brecken Lace Up Hiking Boot",
+      "ShortDescription": "Footwear for men, selected for hiking and time outdoors.",
+      "FullDescription": "Skechers Slip-ins Waterproof Relaxed Fit Glide Step Randell Brecken Lace Up Hiking Boot from Skechers. Explore this model in the hiking shoes collection.",
+      "Price": 75.0,
+      "ShowOnHomepage": false,
+      "DisplayOrder": 0,
+      "Categories": [
+        {
+          "Name": "Hiking Shoes"
+        }
+      ],
+      "Sizes": [
+        {
+          "Name": "EU 40"
+        },
+        {
+          "Name": "EU 41"
+        },
+        {
+          "Name": "EU 42"
+        },
+        {
+          "Name": "EU 43"
+        },
+        {
+          "Name": "EU 44"
+        },
+        {
+          "Name": "EU 45"
+        }
+      ],
+      "Gender": "Men",
+      "Translations": [
+        {
+          "Language": "ar",
+          "LocaleKey": "Name",
+          "LocaleValue": "حذاء رجالي | Skechers Slip-ins Waterproof Relaxed Fit Glide Step Randell Brecken Lace Up Hiking Boot"
+        },
+        {
+          "Language": "ar",
+          "LocaleKey": "ShortDescription",
+          "LocaleValue": "حذاء رجالي ضمن تشكيلة أحذية الهايكنغ، مناسب لـالمشي والرحلات الخارجية."
+        },
+        {
+          "Language": "ar",
+          "LocaleKey": "FullDescription",
+          "LocaleValue": "حذاء رجالي ضمن تشكيلة أحذية الهايكنغ، مناسب لـالمشي والرحلات الخارجية. من ماركة Skechers."
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "Name",
+          "LocaleValue": "Skechers Slip-ins Waterproof Relaxed Fit Glide Step Randell Brecken Lace Up Hiking Boot"
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "ShortDescription",
+          "LocaleValue": "Footwear for men, selected for hiking and time outdoors."
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "FullDescription",
+          "LocaleValue": "Skechers Slip-ins Waterproof Relaxed Fit Glide Step Randell Brecken Lace Up Hiking Boot from Skechers. Explore this model in the hiking shoes collection."
+        }
+      ],
+      "Image": "images/0001120_skechers-slip-ins-waterproof-relaxed-fit-glide-step-randell-brecken-lace-up-hiking-boot.webp"
+    },
+    {
+      "SKU": "KH-CAT-047",
+      "Name": "The North Face Hedgehog GORE-TEX Hiking Shoes",
+      "ShortDescription": "Footwear for men, selected for hiking and time outdoors.",
+      "FullDescription": "The North Face Hedgehog GORE-TEX Hiking Shoes from The North Face. Explore this model in the hiking shoes collection.",
+      "Price": 80.0,
+      "ShowOnHomepage": false,
+      "DisplayOrder": 0,
+      "Categories": [
+        {
+          "Name": "Hiking Shoes"
+        }
+      ],
+      "Sizes": [
+        {
+          "Name": "EU 41"
+        },
+        {
+          "Name": "EU 42"
+        },
+        {
+          "Name": "EU 43"
+        },
+        {
+          "Name": "EU 44"
+        },
+        {
+          "Name": "EU 45"
+        },
+        {
+          "Name": "EU 46"
+        }
+      ],
+      "Gender": "Men",
+      "Translations": [
+        {
+          "Language": "ar",
+          "LocaleKey": "Name",
+          "LocaleValue": "حذاء رجالي | The North Face Hedgehog GORE-TEX Hiking Shoes"
+        },
+        {
+          "Language": "ar",
+          "LocaleKey": "ShortDescription",
+          "LocaleValue": "حذاء رجالي ضمن تشكيلة أحذية الهايكنغ، مناسب لـالمشي والرحلات الخارجية."
+        },
+        {
+          "Language": "ar",
+          "LocaleKey": "FullDescription",
+          "LocaleValue": "حذاء رجالي ضمن تشكيلة أحذية الهايكنغ، مناسب لـالمشي والرحلات الخارجية. من ماركة The North Face."
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "Name",
+          "LocaleValue": "The North Face Hedgehog GORE-TEX Hiking Shoes"
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "ShortDescription",
+          "LocaleValue": "Footwear for men, selected for hiking and time outdoors."
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "FullDescription",
+          "LocaleValue": "The North Face Hedgehog GORE-TEX Hiking Shoes from The North Face. Explore this model in the hiking shoes collection."
+        }
+      ],
+      "Image": "images/0001121_the-north-face-hedgehog-gore-tex-hiking-shoes.webp"
+    },
+    {
+      "SKU": "KH-CAT-048",
+      "Name": "Merrell Speed Strike 2 Hiking Shoes",
+      "ShortDescription": "Footwear for men, selected for hiking and time outdoors.",
+      "FullDescription": "Merrell Speed Strike 2 Hiking Shoes from Merrell. Explore this model in the hiking shoes collection.",
+      "Price": 85.0,
+      "ShowOnHomepage": false,
+      "DisplayOrder": 0,
+      "Categories": [
+        {
+          "Name": "Hiking Shoes"
+        }
+      ],
+      "Sizes": [
+        {
+          "Name": "EU 40"
+        },
+        {
+          "Name": "EU 41"
+        },
+        {
+          "Name": "EU 42"
+        },
+        {
+          "Name": "EU 43"
+        },
+        {
+          "Name": "EU 44"
+        }
+      ],
+      "Gender": "Men",
+      "Translations": [
+        {
+          "Language": "ar",
+          "LocaleKey": "Name",
+          "LocaleValue": "حذاء رجالي | Merrell Speed Strike 2 Hiking Shoes"
+        },
+        {
+          "Language": "ar",
+          "LocaleKey": "ShortDescription",
+          "LocaleValue": "حذاء رجالي ضمن تشكيلة أحذية الهايكنغ، مناسب لـالمشي والرحلات الخارجية."
+        },
+        {
+          "Language": "ar",
+          "LocaleKey": "FullDescription",
+          "LocaleValue": "حذاء رجالي ضمن تشكيلة أحذية الهايكنغ، مناسب لـالمشي والرحلات الخارجية. من ماركة Merrell."
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "Name",
+          "LocaleValue": "Merrell Speed Strike 2 Hiking Shoes"
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "ShortDescription",
+          "LocaleValue": "Footwear for men, selected for hiking and time outdoors."
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "FullDescription",
+          "LocaleValue": "Merrell Speed Strike 2 Hiking Shoes from Merrell. Explore this model in the hiking shoes collection."
+        }
+      ],
+      "Image": "images/0001122_merrell-speed-strike-2-hiking-shoes.webp"
+    },
+    {
+      "SKU": "KH-CAT-049",
+      "Name": "Danner Trail 2650 GTX Hiking Shoe",
+      "ShortDescription": "Footwear for men, selected for hiking and time outdoors.",
+      "FullDescription": "Danner Trail 2650 GTX Hiking Shoe from Danner. Explore this model in the hiking shoes collection.",
+      "Price": 65.0,
+      "ShowOnHomepage": false,
+      "DisplayOrder": 0,
+      "Categories": [
+        {
+          "Name": "Hiking Shoes"
+        }
+      ],
+      "Sizes": [
+        {
+          "Name": "EU 39"
+        },
+        {
+          "Name": "EU 40"
+        },
+        {
+          "Name": "EU 41"
+        },
+        {
+          "Name": "EU 42"
+        },
+        {
+          "Name": "EU 43"
+        },
+        {
+          "Name": "EU 44"
+        }
+      ],
+      "Gender": "Men",
+      "Translations": [
+        {
+          "Language": "ar",
+          "LocaleKey": "Name",
+          "LocaleValue": "حذاء رجالي | Danner Trail 2650 GTX Hiking Shoe"
+        },
+        {
+          "Language": "ar",
+          "LocaleKey": "ShortDescription",
+          "LocaleValue": "حذاء رجالي ضمن تشكيلة أحذية الهايكنغ، مناسب لـالمشي والرحلات الخارجية."
+        },
+        {
+          "Language": "ar",
+          "LocaleKey": "FullDescription",
+          "LocaleValue": "حذاء رجالي ضمن تشكيلة أحذية الهايكنغ، مناسب لـالمشي والرحلات الخارجية. من ماركة Danner."
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "Name",
+          "LocaleValue": "Danner Trail 2650 GTX Hiking Shoe"
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "ShortDescription",
+          "LocaleValue": "Footwear for men, selected for hiking and time outdoors."
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "FullDescription",
+          "LocaleValue": "Danner Trail 2650 GTX Hiking Shoe from Danner. Explore this model in the hiking shoes collection."
+        }
+      ],
+      "Image": "images/0001123_danner-trail-2650-gtx-hiking-shoe.webp"
+    },
+    {
+      "SKU": "KH-CAT-050",
+      "Name": "Timberland Mt Maddsen Mid Waterproof Lace Up Hiking Boots",
+      "ShortDescription": "Footwear for men, selected for hiking and time outdoors.",
+      "FullDescription": "Timberland Mt Maddsen Mid Waterproof Lace Up Hiking Boots from Timberland. Explore this model in the hiking shoes collection.",
+      "Price": 70.0,
+      "ShowOnHomepage": true,
+      "DisplayOrder": 0,
+      "Categories": [
+        {
+          "Name": "Hiking Shoes"
+        }
+      ],
+      "Sizes": [
+        {
+          "Name": "EU 40"
+        },
+        {
+          "Name": "EU 41"
+        },
+        {
+          "Name": "EU 42"
+        },
+        {
+          "Name": "EU 43"
+        },
+        {
+          "Name": "EU 44"
+        },
+        {
+          "Name": "EU 45"
+        }
+      ],
+      "Gender": "Men",
+      "Translations": [
+        {
+          "Language": "ar",
+          "LocaleKey": "Name",
+          "LocaleValue": "حذاء رجالي | Timberland Mt Maddsen Mid Waterproof Lace Up Hiking Boots"
+        },
+        {
+          "Language": "ar",
+          "LocaleKey": "ShortDescription",
+          "LocaleValue": "حذاء رجالي ضمن تشكيلة أحذية الهايكنغ، مناسب لـالمشي والرحلات الخارجية."
+        },
+        {
+          "Language": "ar",
+          "LocaleKey": "FullDescription",
+          "LocaleValue": "حذاء رجالي ضمن تشكيلة أحذية الهايكنغ، مناسب لـالمشي والرحلات الخارجية. من ماركة Timberland."
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "Name",
+          "LocaleValue": "Timberland Mt Maddsen Mid Waterproof Lace Up Hiking Boots"
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "ShortDescription",
+          "LocaleValue": "Footwear for men, selected for hiking and time outdoors."
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "FullDescription",
+          "LocaleValue": "Timberland Mt Maddsen Mid Waterproof Lace Up Hiking Boots from Timberland. Explore this model in the hiking shoes collection."
+        }
+      ],
+      "Image": "images/0001072_timberland-mt-maddsen-mid-waterproof-lace-up-hiking-boots.webp"
+    },
+    {
+      "SKU": "KH-CAT-051",
+      "Name": "Oboz Sawtooth Ascent Low Hiking Shoes",
+      "ShortDescription": "Footwear for men, selected for hiking and time outdoors.",
+      "FullDescription": "Oboz Sawtooth Ascent Low Hiking Shoes from Oboz. Explore this model in the hiking shoes collection.",
+      "Price": 75.0,
+      "ShowOnHomepage": false,
+      "DisplayOrder": 0,
+      "Categories": [
+        {
+          "Name": "Hiking Shoes"
+        }
+      ],
+      "Sizes": [
+        {
+          "Name": "EU 41"
+        },
+        {
+          "Name": "EU 42"
+        },
+        {
+          "Name": "EU 43"
+        },
+        {
+          "Name": "EU 44"
+        },
+        {
+          "Name": "EU 45"
+        },
+        {
+          "Name": "EU 46"
+        }
+      ],
+      "Gender": "Men",
+      "Translations": [
+        {
+          "Language": "ar",
+          "LocaleKey": "Name",
+          "LocaleValue": "حذاء رجالي | Oboz Sawtooth Ascent Low Hiking Shoes"
+        },
+        {
+          "Language": "ar",
+          "LocaleKey": "ShortDescription",
+          "LocaleValue": "حذاء رجالي ضمن تشكيلة أحذية الهايكنغ، مناسب لـالمشي والرحلات الخارجية."
+        },
+        {
+          "Language": "ar",
+          "LocaleKey": "FullDescription",
+          "LocaleValue": "حذاء رجالي ضمن تشكيلة أحذية الهايكنغ، مناسب لـالمشي والرحلات الخارجية. من ماركة Oboz."
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "Name",
+          "LocaleValue": "Oboz Sawtooth Ascent Low Hiking Shoes"
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "ShortDescription",
+          "LocaleValue": "Footwear for men, selected for hiking and time outdoors."
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "FullDescription",
+          "LocaleValue": "Oboz Sawtooth Ascent Low Hiking Shoes from Oboz. Explore this model in the hiking shoes collection."
+        }
+      ],
+      "Image": "images/0001124_oboz-sawtooth-ascent-low-hiking-shoes.webp"
+    },
+    {
+      "SKU": "KH-CAT-052",
+      "Name": "Danner Mountain 600 Leaf GTX Hiking Boot",
+      "ShortDescription": "Footwear for women, selected for hiking and time outdoors.",
+      "FullDescription": "Danner Mountain 600 Leaf GTX Hiking Boot from Danner. Explore this model in the hiking shoes collection.",
+      "Price": 80.0,
+      "ShowOnHomepage": false,
+      "DisplayOrder": 0,
+      "Categories": [
+        {
+          "Name": "Hiking Shoes"
+        }
+      ],
+      "Sizes": [
+        {
+          "Name": "EU 36"
+        },
+        {
+          "Name": "EU 37"
+        },
+        {
+          "Name": "EU 38"
+        },
+        {
+          "Name": "EU 39"
+        }
+      ],
+      "Gender": "Women",
+      "Translations": [
+        {
+          "Language": "ar",
+          "LocaleKey": "Name",
+          "LocaleValue": "حذاء نسائي | Danner Mountain 600 Leaf GTX Hiking Boot"
+        },
+        {
+          "Language": "ar",
+          "LocaleKey": "ShortDescription",
+          "LocaleValue": "حذاء نسائي ضمن تشكيلة أحذية الهايكنغ، مناسب لـالمشي والرحلات الخارجية."
+        },
+        {
+          "Language": "ar",
+          "LocaleKey": "FullDescription",
+          "LocaleValue": "حذاء نسائي ضمن تشكيلة أحذية الهايكنغ، مناسب لـالمشي والرحلات الخارجية. من ماركة Danner."
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "Name",
+          "LocaleValue": "Danner Mountain 600 Leaf GTX Hiking Boot"
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "ShortDescription",
+          "LocaleValue": "Footwear for women, selected for hiking and time outdoors."
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "FullDescription",
+          "LocaleValue": "Danner Mountain 600 Leaf GTX Hiking Boot from Danner. Explore this model in the hiking shoes collection."
+        }
+      ],
+      "Image": "images/0001125_danner-mountain-600-leaf-gtx-hiking-boot.webp"
+    },
+    {
+      "SKU": "KH-CAT-053",
+      "Name": "Timberland Motion Access Low Hiking Shoes",
+      "ShortDescription": "Footwear for women, selected for hiking and time outdoors.",
+      "FullDescription": "Timberland Motion Access Low Hiking Shoes from Timberland. Explore this model in the hiking shoes collection.",
+      "Price": 85.0,
+      "ShowOnHomepage": false,
+      "DisplayOrder": 0,
+      "Categories": [
+        {
+          "Name": "Hiking Shoes"
+        }
+      ],
+      "Sizes": [
+        {
+          "Name": "EU 35"
+        },
+        {
+          "Name": "EU 36"
+        },
+        {
+          "Name": "EU 37"
+        },
+        {
+          "Name": "EU 38"
+        },
+        {
+          "Name": "EU 39"
+        }
+      ],
+      "Gender": "Women",
+      "Translations": [
+        {
+          "Language": "ar",
+          "LocaleKey": "Name",
+          "LocaleValue": "حذاء نسائي | Timberland Motion Access Low Hiking Shoes"
+        },
+        {
+          "Language": "ar",
+          "LocaleKey": "ShortDescription",
+          "LocaleValue": "حذاء نسائي ضمن تشكيلة أحذية الهايكنغ، مناسب لـالمشي والرحلات الخارجية."
+        },
+        {
+          "Language": "ar",
+          "LocaleKey": "FullDescription",
+          "LocaleValue": "حذاء نسائي ضمن تشكيلة أحذية الهايكنغ، مناسب لـالمشي والرحلات الخارجية. من ماركة Timberland."
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "Name",
+          "LocaleValue": "Timberland Motion Access Low Hiking Shoes"
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "ShortDescription",
+          "LocaleValue": "Footwear for women, selected for hiking and time outdoors."
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "FullDescription",
+          "LocaleValue": "Timberland Motion Access Low Hiking Shoes from Timberland. Explore this model in the hiking shoes collection."
+        }
+      ],
+      "Image": "images/0001126_timberland-motion-access-low-hiking-shoes.webp"
+    },
+    {
+      "SKU": "KH-CAT-054",
+      "Name": "Merrell Siren Edge 3 Hiking Shoes",
+      "ShortDescription": "Footwear for women, selected for hiking and time outdoors.",
+      "FullDescription": "Merrell Siren Edge 3 Hiking Shoes from Merrell. Explore this model in the hiking shoes collection.",
+      "Price": 65.0,
+      "ShowOnHomepage": false,
+      "DisplayOrder": 0,
+      "Categories": [
+        {
+          "Name": "Hiking Shoes"
+        }
+      ],
+      "Sizes": [
+        {
+          "Name": "EU 36"
+        },
+        {
+          "Name": "EU 37"
+        },
+        {
+          "Name": "EU 38"
+        },
+        {
+          "Name": "EU 39"
+        },
+        {
+          "Name": "EU 40"
+        }
+      ],
+      "Gender": "Women",
+      "Translations": [
+        {
+          "Language": "ar",
+          "LocaleKey": "Name",
+          "LocaleValue": "حذاء نسائي | Merrell Siren Edge 3 Hiking Shoes"
+        },
+        {
+          "Language": "ar",
+          "LocaleKey": "ShortDescription",
+          "LocaleValue": "حذاء نسائي ضمن تشكيلة أحذية الهايكنغ، مناسب لـالمشي والرحلات الخارجية."
+        },
+        {
+          "Language": "ar",
+          "LocaleKey": "FullDescription",
+          "LocaleValue": "حذاء نسائي ضمن تشكيلة أحذية الهايكنغ، مناسب لـالمشي والرحلات الخارجية. من ماركة Merrell."
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "Name",
+          "LocaleValue": "Merrell Siren Edge 3 Hiking Shoes"
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "ShortDescription",
+          "LocaleValue": "Footwear for women, selected for hiking and time outdoors."
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "FullDescription",
+          "LocaleValue": "Merrell Siren Edge 3 Hiking Shoes from Merrell. Explore this model in the hiking shoes collection."
+        }
+      ],
+      "Image": "images/0001127_merrell-siren-edge-3-hiking-shoes.webp"
+    },
+    {
+      "SKU": "KH-CAT-055",
+      "Name": "adidas Terrex Freehiker 3 Low GORE-TEX Hiking Shoes",
+      "ShortDescription": "Footwear for women, selected for hiking and time outdoors.",
+      "FullDescription": "adidas Terrex Freehiker 3 Low GORE-TEX Hiking Shoes from adidas. Explore this model in the hiking shoes collection.",
+      "Price": 70.0,
+      "ShowOnHomepage": false,
+      "DisplayOrder": 0,
+      "Categories": [
+        {
+          "Name": "Hiking Shoes"
+        }
+      ],
+      "Sizes": [
+        {
+          "Name": "EU 37"
+        },
+        {
+          "Name": "EU 38"
+        },
+        {
+          "Name": "EU 39"
+        },
+        {
+          "Name": "EU 40"
+        },
+        {
+          "Name": "EU 41"
+        }
+      ],
+      "Gender": "Women",
+      "Translations": [
+        {
+          "Language": "ar",
+          "LocaleKey": "Name",
+          "LocaleValue": "حذاء نسائي | adidas Terrex Freehiker 3 Low GORE-TEX Hiking Shoes"
+        },
+        {
+          "Language": "ar",
+          "LocaleKey": "ShortDescription",
+          "LocaleValue": "حذاء نسائي ضمن تشكيلة أحذية الهايكنغ، مناسب لـالمشي والرحلات الخارجية."
+        },
+        {
+          "Language": "ar",
+          "LocaleKey": "FullDescription",
+          "LocaleValue": "حذاء نسائي ضمن تشكيلة أحذية الهايكنغ، مناسب لـالمشي والرحلات الخارجية. من ماركة adidas."
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "Name",
+          "LocaleValue": "adidas Terrex Freehiker 3 Low GORE-TEX Hiking Shoes"
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "ShortDescription",
+          "LocaleValue": "Footwear for women, selected for hiking and time outdoors."
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "FullDescription",
+          "LocaleValue": "adidas Terrex Freehiker 3 Low GORE-TEX Hiking Shoes from adidas. Explore this model in the hiking shoes collection."
+        }
+      ],
+      "Image": "images/0001073_adidas-terrex-freehiker-3-low-gore-tex-hiking-shoes.webp"
+    },
+    {
+      "SKU": "KH-CAT-056",
+      "Name": "PUMA Explore NITRO Hiking Shoes",
+      "ShortDescription": "Footwear for women, selected for hiking and time outdoors.",
+      "FullDescription": "PUMA Explore NITRO Hiking Shoes from PUMA. Explore this model in the hiking shoes collection.",
+      "Price": 75.0,
+      "ShowOnHomepage": false,
+      "DisplayOrder": 0,
+      "Categories": [
+        {
+          "Name": "Hiking Shoes"
+        }
+      ],
+      "Sizes": [
+        {
+          "Name": "EU 36"
+        },
+        {
+          "Name": "EU 37"
+        },
+        {
+          "Name": "EU 38"
+        },
+        {
+          "Name": "EU 39"
+        }
+      ],
+      "Gender": "Women",
+      "Translations": [
+        {
+          "Language": "ar",
+          "LocaleKey": "Name",
+          "LocaleValue": "حذاء نسائي | PUMA Explore NITRO Hiking Shoes"
+        },
+        {
+          "Language": "ar",
+          "LocaleKey": "ShortDescription",
+          "LocaleValue": "حذاء نسائي ضمن تشكيلة أحذية الهايكنغ، مناسب لـالمشي والرحلات الخارجية."
+        },
+        {
+          "Language": "ar",
+          "LocaleKey": "FullDescription",
+          "LocaleValue": "حذاء نسائي ضمن تشكيلة أحذية الهايكنغ، مناسب لـالمشي والرحلات الخارجية. من ماركة PUMA."
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "Name",
+          "LocaleValue": "PUMA Explore NITRO Hiking Shoes"
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "ShortDescription",
+          "LocaleValue": "Footwear for women, selected for hiking and time outdoors."
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "FullDescription",
+          "LocaleValue": "PUMA Explore NITRO Hiking Shoes from PUMA. Explore this model in the hiking shoes collection."
+        }
+      ],
+      "Image": "images/0001128_puma-explore-nitro-hiking-shoes.webp"
+    },
+    {
+      "SKU": "KH-CAT-057",
+      "Name": "Vivobarefoot Tracker Leather AT Low Hiking Shoes",
+      "ShortDescription": "Footwear for women, selected for hiking and time outdoors.",
+      "FullDescription": "Vivobarefoot Tracker Leather AT Low Hiking Shoes from Vivobarefoot. Explore this model in the hiking shoes collection.",
+      "Price": 80.0,
+      "ShowOnHomepage": false,
+      "DisplayOrder": 0,
+      "Categories": [
+        {
+          "Name": "Hiking Shoes"
+        }
+      ],
+      "Sizes": [
+        {
+          "Name": "EU 35"
+        },
+        {
+          "Name": "EU 36"
+        },
+        {
+          "Name": "EU 37"
+        },
+        {
+          "Name": "EU 38"
+        },
+        {
+          "Name": "EU 39"
+        }
+      ],
+      "Gender": "Women",
+      "Translations": [
+        {
+          "Language": "ar",
+          "LocaleKey": "Name",
+          "LocaleValue": "حذاء نسائي | Vivobarefoot Tracker Leather AT Low Hiking Shoes"
+        },
+        {
+          "Language": "ar",
+          "LocaleKey": "ShortDescription",
+          "LocaleValue": "حذاء نسائي ضمن تشكيلة أحذية الهايكنغ، مناسب لـالمشي والرحلات الخارجية."
+        },
+        {
+          "Language": "ar",
+          "LocaleKey": "FullDescription",
+          "LocaleValue": "حذاء نسائي ضمن تشكيلة أحذية الهايكنغ، مناسب لـالمشي والرحلات الخارجية. من ماركة Vivobarefoot."
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "Name",
+          "LocaleValue": "Vivobarefoot Tracker Leather AT Low Hiking Shoes"
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "ShortDescription",
+          "LocaleValue": "Footwear for women, selected for hiking and time outdoors."
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "FullDescription",
+          "LocaleValue": "Vivobarefoot Tracker Leather AT Low Hiking Shoes from Vivobarefoot. Explore this model in the hiking shoes collection."
+        }
+      ],
+      "Image": "images/0001129_vivobarefoot-tracker-leather-at-low-hiking-shoes.webp"
+    },
+    {
+      "SKU": "KH-CAT-058",
+      "Name": "Keen Targhee III Waterproof Hiking Boots",
+      "ShortDescription": "Footwear for women, selected for hiking and time outdoors.",
+      "FullDescription": "Keen Targhee III Waterproof Hiking Boots from Keen. Explore this model in the hiking shoes collection.",
+      "Price": 85.0,
+      "ShowOnHomepage": false,
+      "DisplayOrder": 0,
+      "Categories": [
+        {
+          "Name": "Hiking Shoes"
+        }
+      ],
+      "Sizes": [
+        {
+          "Name": "EU 36"
+        },
+        {
+          "Name": "EU 37"
+        },
+        {
+          "Name": "EU 38"
+        },
+        {
+          "Name": "EU 39"
+        },
+        {
+          "Name": "EU 40"
+        }
+      ],
+      "Gender": "Women",
+      "Translations": [
+        {
+          "Language": "ar",
+          "LocaleKey": "Name",
+          "LocaleValue": "حذاء نسائي | Keen Targhee III Waterproof Hiking Boots"
+        },
+        {
+          "Language": "ar",
+          "LocaleKey": "ShortDescription",
+          "LocaleValue": "حذاء نسائي ضمن تشكيلة أحذية الهايكنغ، مناسب لـالمشي والرحلات الخارجية."
+        },
+        {
+          "Language": "ar",
+          "LocaleKey": "FullDescription",
+          "LocaleValue": "حذاء نسائي ضمن تشكيلة أحذية الهايكنغ، مناسب لـالمشي والرحلات الخارجية. من ماركة Keen."
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "Name",
+          "LocaleValue": "Keen Targhee III Waterproof Hiking Boots"
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "ShortDescription",
+          "LocaleValue": "Footwear for women, selected for hiking and time outdoors."
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "FullDescription",
+          "LocaleValue": "Keen Targhee III Waterproof Hiking Boots from Keen. Explore this model in the hiking shoes collection."
+        }
+      ],
+      "Image": "images/0001130_keen-targhee-iii-waterproof-hiking-boots.webp"
+    },
+    {
+      "SKU": "KH-CAT-059",
+      "Name": "Merrell Moab Speed 2 Hiking Shoes",
+      "ShortDescription": "Footwear for women, selected for hiking and time outdoors.",
+      "FullDescription": "Merrell Moab Speed 2 Hiking Shoes from Merrell. Explore this model in the hiking shoes collection.",
+      "Price": 65.0,
+      "ShowOnHomepage": false,
+      "DisplayOrder": 0,
+      "Categories": [
+        {
+          "Name": "Hiking Shoes"
+        }
+      ],
+      "Sizes": [
+        {
+          "Name": "EU 37"
+        },
+        {
+          "Name": "EU 38"
+        },
+        {
+          "Name": "EU 39"
+        },
+        {
+          "Name": "EU 40"
+        },
+        {
+          "Name": "EU 41"
+        }
+      ],
+      "Gender": "Women",
+      "Translations": [
+        {
+          "Language": "ar",
+          "LocaleKey": "Name",
+          "LocaleValue": "حذاء نسائي | Merrell Moab Speed 2 Hiking Shoes"
+        },
+        {
+          "Language": "ar",
+          "LocaleKey": "ShortDescription",
+          "LocaleValue": "حذاء نسائي ضمن تشكيلة أحذية الهايكنغ، مناسب لـالمشي والرحلات الخارجية."
+        },
+        {
+          "Language": "ar",
+          "LocaleKey": "FullDescription",
+          "LocaleValue": "حذاء نسائي ضمن تشكيلة أحذية الهايكنغ، مناسب لـالمشي والرحلات الخارجية. من ماركة Merrell."
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "Name",
+          "LocaleValue": "Merrell Moab Speed 2 Hiking Shoes"
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "ShortDescription",
+          "LocaleValue": "Footwear for women, selected for hiking and time outdoors."
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "FullDescription",
+          "LocaleValue": "Merrell Moab Speed 2 Hiking Shoes from Merrell. Explore this model in the hiking shoes collection."
+        }
+      ],
+      "Image": "images/0001131_merrell-moab-speed-2-hiking-shoes.webp"
+    }
+  ],
+  "Categories": [
+    {
+      "Name": "Casual Shoes",
+      "Description": "<p>Discover comfortable and stylish casual shoes for men and women, perfect for everyday wear from your favorite brands.</p>",
+      "ShowOnHomepage": true,
+      "DisplayOrder": 1,
+      "Translations": [
+        {
+          "Language": "ar",
+          "LocaleKey": "Name",
+          "LocaleValue": "أحذية يومية"
+        },
+        {
+          "Language": "ar",
+          "LocaleKey": "Description",
+          "LocaleValue": "<p>اكتشف تشكيلة من الأحذية اليومية الرجالية والنسائية التي تجمع بين الراحة والأناقة، من أشهر الماركات العالمية.</p>"
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "Name",
+          "LocaleValue": "Casual Shoes"
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "Description",
+          "LocaleValue": "Discover comfortable and stylish casual shoes for men and women, perfect for everyday wear from your favorite brands."
+        }
+      ],
+      "Image": "images/0001004_casual-shoes.jpeg"
+    },
+    {
+      "Name": "Formal Shoes",
+      "ShowOnHomepage": true,
+      "DisplayOrder": 2,
+      "Translations": [
+        {
+          "Language": "ar",
+          "LocaleKey": "Name",
+          "LocaleValue": "أحذية رسمية"
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "Name",
+          "LocaleValue": "Formal Shoes"
+        }
+      ],
+      "Image": "images/0001005_formal-shoes.jpeg"
+    },
+    {
+      "Name": "Sports Shoes",
+      "ShowOnHomepage": true,
+      "DisplayOrder": 3,
+      "Translations": [
+        {
+          "Language": "ar",
+          "LocaleKey": "Name",
+          "LocaleValue": "أحذية رياضية"
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "Name",
+          "LocaleValue": "Sports Shoes"
+        }
+      ],
+      "Image": "images/0001006_sports-shoes.jpeg"
+    },
+    {
+      "Name": "Hiking Shoes",
+      "ShowOnHomepage": true,
+      "DisplayOrder": 4,
+      "Translations": [
+        {
+          "Language": "ar",
+          "LocaleKey": "Name",
+          "LocaleValue": "أحذية الهايكنغ"
+        },
+        {
+          "Language": "en",
+          "LocaleKey": "Name",
+          "LocaleValue": "Hiking Shoes"
+        }
+      ],
+      "Image": "images/0001007_hiking-shoes.jpeg"
+    }
+  ],
+  "ThemeSettings": [
+    {
+      "Name": "storeinformationsettings.defaultstoretheme",
+      "Value": "Summit"
+    },
+    {
+      "Name": "storeinformationsettings.logopictureid",
+      "Image": "images/0001002_KHOTWA-logo.png"
+    },
+    {
+      "Name": "themesummitsettings.colorpreset",
+      "Value": "trailhead"
+    },
+    {
+      "Name": "themesummitsettings.containerwidth",
+      "Value": "1440"
+    },
+    {
+      "Name": "themesummitsettings.hero1buttontext",
+      "Value": "Shop now"
+    },
+    {
+      "Name": "themesummitsettings.hero1pictureid",
+      "Image": "images/0001068_summit-casual.png"
+    },
+    {
+      "Name": "themesummitsettings.hero1text",
+      "Value": "Find your pair for workdays and weekends."
+    },
+    {
+      "Name": "themesummitsettings.hero1title",
+      "Value": "Everyday Shoes"
+    },
+    {
+      "Name": "themesummitsettings.hero1url",
+      "Value": "/%D8%A3%D8%AD%D8%B0%D9%8A%D8%A9-%D9%8A%D9%88%D9%85%D9%8A%D8%A9"
+    },
+    {
+      "Name": "themesummitsettings.hero2buttontext",
+      "Value": "Shop now"
+    },
+    {
+      "Name": "themesummitsettings.hero2pictureid",
+      "Image": "images/0001069_summit-sports.png"
+    },
+    {
+      "Name": "themesummitsettings.hero2text",
+      "Value": "Find your pair for running and training."
+    },
+    {
+      "Name": "themesummitsettings.hero2title",
+      "Value": "Sports Shoes"
+    },
+    {
+      "Name": "themesummitsettings.hero2url",
+      "Value": "/%D8%A3%D8%AD%D8%B0%D9%8A%D8%A9-%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A9"
+    },
+    {
+      "Name": "themesummitsettings.hero3buttontext",
+      "Value": "Shop now"
+    },
+    {
+      "Name": "themesummitsettings.hero3pictureid",
+      "Image": "images/0001070_summit-hiking.png"
+    },
+    {
+      "Name": "themesummitsettings.hero3text",
+      "Value": "Find your pair for trails and mountain walks."
+    },
+    {
+      "Name": "themesummitsettings.hero3title",
+      "Value": "Hiking Shoes"
+    },
+    {
+      "Name": "themesummitsettings.hero3url",
+      "Value": "/%D8%A3%D8%AD%D8%B0%D9%8A%D8%A9-%D8%A7%D9%84%D9%87%D8%A7%D9%8A%D9%83%D9%86%D8%BA"
+    },
+    {
+      "Name": "themesummitsettings.herointerval",
+      "Value": "0"
+    },
+    {
+      "Name": "themesummitsettings.productsperrowdesktop",
+      "Value": "4"
+    },
+    {
+      "Name": "themesummitsettings.showhero",
+      "Value": "True"
+    },
+    {
+      "Name": "themesummitsettings.showuspbar",
+      "Value": "False"
+    },
+    {
+      "Name": "themesummitsettings.topbartext",
+      "Value": ""
+    }
+  ],
+  "ThemeTranslations": [
+    {
+      "Language": "ar",
+      "Name": "themesummitsettings.hero1title",
+      "LocaleValue": "أحذية لكل يوم"
+    },
+    {
+      "Language": "ar",
+      "Name": "themesummitsettings.hero1text",
+      "LocaleValue": "اختار حذاءك للدوام والطلعات."
+    },
+    {
+      "Language": "ar",
+      "Name": "themesummitsettings.hero1buttontext",
+      "LocaleValue": "تسوّق الآن"
+    },
+    {
+      "Language": "ar",
+      "Name": "themesummitsettings.hero2title",
+      "LocaleValue": "أحذية للجري والتمرين"
+    },
+    {
+      "Language": "ar",
+      "Name": "themesummitsettings.hero2text",
+      "LocaleValue": "اختار الحذاء المناسب لتمرينك."
+    },
+    {
+      "Language": "ar",
+      "Name": "themesummitsettings.hero2buttontext",
+      "LocaleValue": "تسوّق الآن"
+    },
+    {
+      "Language": "ar",
+      "Name": "themesummitsettings.hero3title",
+      "LocaleValue": "أحذيةالهايكنغ"
+    },
+    {
+      "Language": "ar",
+      "Name": "themesummitsettings.hero3text",
+      "LocaleValue": "استكشف أحذية للمسارات والرحلات الجبلية."
+    },
+    {
+      "Language": "ar",
+      "Name": "themesummitsettings.hero3buttontext",
+      "LocaleValue": "تسوّق الآن"
+    }
+  ],
+  "Store": [
+    {
+      "Name": "KHOTWA",
+      "DefaultTitle": "KHOTWA",
+      "HomepageTitle": "Footwear for every day and every trail",
+      "HomepageDescription": "Shop casual, formal, sports and hiking shoes for men and women at KHOTWA."
+    }
+  ],
+  "Topics": [
+    {
+      "SystemName": "AboutUs",
+      "Title": "من نحن | About KHOTWA",
+      "Body": "<p>خطوة متجر أحذية للرجال والنساء من ماركات مختلفة. تصفّح الأحذية اليومية والرسمية والرياضية وأحذية الهايكنغ، واستعن برِباط لاختيار القسم المناسب لك.</p><p><br></p><p>KHOTWA offers men’s and women’s footwear from different brands. Browse casual, formal, sports and hiking shoes, or ask Ribat to help you find the right category.</p>"
+    }
+  ],
+  "Discounts": [
+    {
+      "Name": "KHOTWA10 – 10% off",
+      "CouponCode": "KHOTWA10",
+      "UsePercentage": true,
+      "DiscountPercentage": 10.0,
+      "DiscountAmount": 0.0,
+      "RequiresCouponCode": true
+    }
+  ]
+}
