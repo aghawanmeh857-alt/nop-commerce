@@ -20,6 +20,17 @@ The import workbook uses absolute local image paths, so build it on the same mac
 
 New installs require customers to sign in before checkout. On an existing database, clear **Anonymous checkout allowed** under **Configuration → Settings → Order settings → Checkout**, then save.
 
+### Local port already in use
+
+The `Nop.Web` profile listens on HTTPS port `59579` and HTTP port `59580`. If Visual Studio reports `address already in use`, check which process is listening:
+
+```powershell
+Get-NetTCPConnection -LocalPort 59579,59580 -State Listen -ErrorAction SilentlyContinue |
+    Select-Object LocalPort, OwningProcess
+```
+
+If the listener is an earlier instance of this project's `Nop.Web`, stop that run from its terminal or Visual Studio session. Restart the `Nop.Web` profile and check [the local storefront](https://localhost:59579/).
+
 ## Restore the KHOTWA homepage
 
 The [homepage snapshot](project-data/homepage.json) includes the English and Arabic **About Us** content and the Summit settings for the benefits strip, activity tiles, hiking collection and shopping cards. The home page uses Summit's built-in section order.
