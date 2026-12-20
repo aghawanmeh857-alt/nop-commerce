@@ -1,0 +1,187 @@
+{
+  "SummitSettings": [
+    {
+      "Key": "activitiestitle",
+      "Value": "Shop by activity"
+    },
+    {
+      "Key": "activity1title",
+      "Value": "Everyday wear"
+    },
+    {
+      "Key": "activity1url",
+      "Value": "/casual-shoes"
+    },
+    {
+      "Key": "activity2title",
+      "Value": "Work & occasions"
+    },
+    {
+      "Key": "activity2url",
+      "Value": "/formal-shoes"
+    },
+    {
+      "Key": "activity3title",
+      "Value": "Running & training"
+    },
+    {
+      "Key": "activity3url",
+      "Value": "/sports-shoes"
+    },
+    {
+      "Key": "activity4title",
+      "Value": "Hiking & trails"
+    },
+    {
+      "Key": "activity4url",
+      "Value": "/hiking-shoes"
+    },
+    {
+      "Key": "promo1text",
+      "Value": "Find shoes for workdays and weekends."
+    },
+    {
+      "Key": "promo1title",
+      "Value": "Everyday essentials"
+    },
+    {
+      "Key": "promo1url",
+      "Value": "/casual-shoes"
+    },
+    {
+      "Key": "promo2text",
+      "Value": "Explore formal shoes for men and women."
+    },
+    {
+      "Key": "promo2title",
+      "Value": "Dress for the occasion"
+    },
+    {
+      "Key": "promo2url",
+      "Value": "/formal-shoes"
+    },
+    {
+      "Key": "promo3text",
+      "Value": "Browse sports shoes for your next workout."
+    },
+    {
+      "Key": "promo3title",
+      "Value": "Ready to move"
+    },
+    {
+      "Key": "promo3url",
+      "Value": "/sports-shoes"
+    },
+    {
+      "Key": "seasonalbuttontext",
+      "Value": "Shop hiking shoes"
+    },
+    {
+      "Key": "seasonallabel",
+      "Value": "The hiking collection"
+    },
+    {
+      "Key": "seasonallinks",
+      "Value": ""
+    },
+    {
+      "Key": "seasonalseason",
+      "Value": "winter"
+    },
+    {
+      "Key": "seasonaltext",
+      "Value": "Explore hiking shoes and boots for your next outdoor trip."
+    },
+    {
+      "Key": "seasonaltitle",
+      "Value": "Find your next trail shoes"
+    },
+    {
+      "Key": "seasonalurl",
+      "Value": "/hiking-shoes"
+    },
+    {
+      "Key": "showactivities",
+      "Value": "True"
+    },
+    {
+      "Key": "showpromotiles",
+      "Value": "True"
+    },
+    {
+      "Key": "showseasonal",
+      "Value": "True"
+    },
+    {
+      "Key": "showuspbar",
+      "Value": "True"
+    },
+    {
+      "Key": "usp1text",
+      "Value": "Footwear for both"
+    },
+    {
+      "Key": "usp1title",
+      "Value": "Men & Women"
+    },
+    {
+      "Key": "usp2text",
+      "Value": "Casual, formal, sports and hiking"
+    },
+    {
+      "Key": "usp2title",
+      "Value": "Four shoe collections"
+    },
+    {
+      "Key": "usp3text",
+      "Value": "See EU sizes on each product"
+    },
+    {
+      "Key": "usp3title",
+      "Value": "Choose your size"
+    },
+    {
+      "Key": "usp4text",
+      "Value": "Ask the store chatbot"
+    },
+    {
+      "Key": "usp4title",
+      "Value": "Need a hand?"
+    }
+  ],
+  "HomepageText": {
+    "SystemName": "HomepageText",
+    "Title": "About Us",
+    "Body": "<p>KHOTWA is an online shoe store for men and women. Shop casual, formal, sports and hiking shoes in one place.</p>",
+    "Published": true,
+    "Translations": [
+      {
+        "Language": "ar",
+        "LocaleKey": "Body",
+        "LocaleValue": "<p>خطوة متجر أحذية إلكتروني للرجال والنساء. تصفّح الأحذية اليومية والرسمية والرياضية وأحذية الهايكنغ في مكان واحد.</p>"
+      },
+      {
+        "Language": "ar",
+        "LocaleKey": "Title",
+        "LocaleValue": "من نحن"
+      },
+      {
+        "Language": "en",
+        "LocaleKey": "Body",
+        "LocaleValue": "<p>KHOTWA is an online shoe store for men and women. Shop casual, formal, sports and hiking shoes in one place.</p>"
+      },
+      {
+        "Language": "en",
+        "LocaleKey": "Title",
+        "LocaleValue": "About Us"
+      }
+    ]
+  },
+  "ImageFiles": {
+    "0001004_casual-shoes.jpeg": "casual.jpeg",
+    "0001005_formal-shoes.jpeg": "formal.jpeg",
+    "0001006_sports-shoes.jpeg": "sports.jpeg",
+    "0001007_hiking-shoes.jpeg": "hiking.jpeg",
+    "0001070_summit-hiking.png": "hiking-banner.png"
+  }
+}

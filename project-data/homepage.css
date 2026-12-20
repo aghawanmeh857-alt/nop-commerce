@@ -1,0 +1,49 @@
+/* Compact About Us section on the KHOTWA homepage */
+.home-page .page-body:has(.summit-hero, .nop-slider, .bxslider-list) > .summit-intro {
+  margin-block: calc(clamp(26px, 3.4vw, 52px) * -1);
+  text-align: start;
+}
+.home-page .page-body:has(.summit-hero, .nop-slider, .bxslider-list) > .summit-intro .topic-block {
+  max-width: none;
+  padding: clamp(18px, 2.2vw, 30px);
+  border: 1px solid color-mix(in srgb, var(--summit-primary) 14%, transparent);
+  border-radius: 12px;
+  background: color-mix(in srgb, var(--summit-primary) 5%, white);
+}
+.home-page .page-body:has(.summit-hero, .nop-slider, .bxslider-list) > .summit-intro .topic-block-title h2 {
+  margin: 0 0 10px;
+  padding-inline-start: 14px;
+  border-inline-start: 5px solid var(--summit-accent);
+  font-size: var(--summit-fs-xl);
+  line-height: 1.16;
+}
+.home-page .page-body:has(.summit-hero, .nop-slider, .bxslider-list) > .summit-intro .topic-block-body {
+  margin: 0;
+  max-width: 78ch;
+  color: var(--summit-text-muted);
+  font-size: clamp(15px, 1.15vw, 17px);
+  line-height: 1.55;
+}
+
+/* KHOTWA photographs for the Summit home tiles */
+.home-page :is(.summit-activity, .summit-promo__tile):not(:has(img)) {
+  background-image: var(--khotwa-tile-photo);
+  background-position: center;
+  background-size: cover;
+}
+.home-page .summit-activity:nth-child(1), .home-page .summit-promo__tile:nth-child(1) { --khotwa-tile-photo: url('/khotwa-home/casual.jpeg'); }
+.home-page .summit-activity:nth-child(2), .home-page .summit-promo__tile:nth-child(2) { --khotwa-tile-photo: url('/khotwa-home/formal.jpeg'); }
+.home-page .summit-activity:nth-child(3), .home-page .summit-promo__tile:nth-child(3) { --khotwa-tile-photo: url('/khotwa-home/sports.jpeg'); }
+.home-page .summit-activity:nth-child(4) { --khotwa-tile-photo: url('/khotwa-home/hiking.jpeg'); }
+.home-page .summit-seasonal:not(:has(.summit-seasonal__media)) .summit-seasonal__inner::before {
+  content: '';
+  aspect-ratio: 3/2;
+  border-radius: var(--summit-radius-lg);
+  background: url('/khotwa-home/hiking-banner.png') center / cover no-repeat;
+}
+@media (min-width: 1024px) {
+  .home-page .summit-seasonal:not(:has(.summit-seasonal__media)) .summit-seasonal__inner {
+    grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+  }
+}
+.home-page .summit-activity[href="#"] { display: none; }
