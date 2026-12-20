@@ -18,6 +18,8 @@ python project-data/build-import.py --size-id SIZE_ID --gender-id GENDER_ID --me
 
 The import workbook uses absolute local image paths, so build it on the same machine as the nopCommerce server. Import it under **Catalog → Products → Import**. It adds the English product text, price, required EU size options, gender filters and featured products. The Arabic product text, store topics, banner copy and voucher are in the snapshot for configuration in the admin panel.
 
+New installs require customers to sign in before checkout. On an existing database, clear **Anonymous checkout allowed** under **Configuration → Settings → Order settings → Checkout**, then save.
+
 ## Restore the KHOTWA homepage
 
 The [homepage snapshot](project-data/homepage.json) includes the English and Arabic **About Us** content and the Summit settings for the benefits strip, activity tiles, hiking collection and shopping cards. The home page uses Summit's built-in section order.

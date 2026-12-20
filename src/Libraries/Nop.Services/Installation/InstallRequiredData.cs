@@ -1864,7 +1864,7 @@ public partial class InstallationService
             MinOrderSubtotalAmountIncludingTax = false,
             MinOrderTotalAmount = 0,
             AutoUpdateOrderTotalsOnEditingOrder = false,
-            AnonymousCheckoutAllowed = true,
+            AnonymousCheckoutAllowed = false,
             TermsOfServiceOnShoppingCartPage = true,
             TermsOfServiceOnOrderConfirmPage = false,
             OnePageCheckoutEnabled = true,
