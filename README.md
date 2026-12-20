@@ -53,4 +53,11 @@ The [homepage snapshot](project-data/homepage.json) includes the English and Ara
 
 Set up PayPal Commerce with your own Sandbox account if you want to test payment. Install Asyntai separately and link your own chatbot. Developer credentials, customer and order records, and the live database are excluded from this repository.
 
+## Restore the chatbot catalog
+
+1. In Asyntai, select the KHOTWA site and open **Knowledge Base → Add Knowledge → Spreadsheet**. Upload the [catalog CSV](project-data/chatbot-catalog.csv) to add the 60 products, their base prices in USD and EU size options.
+2. Under **Plain Text**, create an entry titled `دليل أقسام خطوة | KHOTWA Shoe Guide` and paste the [bilingual guide](project-data/chatbot-shoe-guide.md). It gives the assistant a short reference for comparisons across categories.
+
+The CSV is a catalog snapshot. Refresh the source in Asyntai after changing catalog prices or size options.
+
 See the [nopCommerce README](README.nopCommerce.md) and [upstream license](LICENSE.md) for platform details.
